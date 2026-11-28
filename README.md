@@ -21,7 +21,62 @@ The solution combines Python, exploratory data analysis, data validation, relati
 - Track corrective action completion and overdue remediation activities.
 - Support management reporting and risk-based decision-making.
 
-## Technologies
+## Technologies## Getting Started
+
+### Prerequisites
+
+- Python 3.11.9
+- Git
+- Power BI Desktop (Windows)
+
+### Environment Setup
+
+Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Activate the virtual environment on Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+On Linux or macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+Install the required Python dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Data Generation and Validation
+
+```bash
+python src/generate_data.py
+python src/validate_data.py
+```
+
+### Exploratory Data Analysis
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open `notebooks/risk_analysis.ipynb` to explore the analytical results.
+
+### Power BI Dashboard
+
+Open `dashboard/operational_risk_monitoring.pbix` using Power BI Desktop.
+
+If the project is cloned to another computer, update the CSV source paths in Power Query to point to the local `data/processed/` directory before refreshing the datasets.
 
 - Python
 - Pandas
@@ -98,7 +153,6 @@ operational-risk-monitoring/
 
 ## Getting Started
 
-## Getting Started
 
 ### Prerequisites
 
@@ -154,6 +208,17 @@ Open `notebooks/risk_analysis.ipynb` to explore the analytical results.
 Open `dashboard/operational_risk_monitoring.pbix` using Power BI Desktop.
 
 If the project is cloned to another computer, update the CSV source paths in Power Query to point to the local `data/processed/` directory before refreshing the datasets.
+
+## Limitations
+
+This project is an educational proof of concept.
+It does not use confidential, proprietary, or real
+banking data and is not affiliated with any
+financial institution.
+
+The dashboard uses static imported datasets
+rather than live operational data sources.
+
 
 ## Skills Demonstrated
 
