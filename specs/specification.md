@@ -92,6 +92,89 @@ The following DAX measures were implemented:
 | Completed Actions | Count completed corrective actions |
 | Action Completion Rate | Monitor remediation progress |
 
+### DAX Measure Definitions
+
+#### Incident Monitoring
+
+```dax
+Total Incidents =
+COUNTROWS(incidents)
+```
+
+```dax
+Total Financial Loss =
+SUM(incidents[financial_loss])
+```
+
+```dax
+Average Financial Loss =
+DIVIDE([Total Financial Loss], [Total Incidents], 0)
+```
+
+```dax
+High Risk Incidents =
+CALCULATE(
+    [Total Incidents],
+    incidents[severity] IN {"High", "Critical"}
+)
+```
+
+```dax
+High Risk Rate =
+DIVIDE([High Risk Incidents], [Total Incidents], 0)
+```
+
+#### Corrective Action Monitoring
+
+```dax
+Total Actions =
+COUNTROWS(corrective_actions)
+```
+
+```dax
+Overdue Actions =
+CALCULATE(
+    [Total Actions],
+    corrective_actions[action_status] = "Overdue"
+)
+```
+
+```dax
+Overdue Action Rate =
+DIVIDE([Overdue Actions], [Total Actions], 0)
+```
+
+```dax
+Completed Actions =
+CALCULATE(
+    [Total Actions],
+    corrective_actions[action_status] = "Completed"
+)
+```
+
+```dax
+Action Completion Rate =
+DIVIDE([Completed Actions], [Total Actions], 0)
+```
+
+Percentage-based measures are formatted as percentages in Power BI.
+
+### DAX Calculated Columns
+
+The following calculated columns support chronological month ordering and consistent English month labels.
+
+```dax
+Month Name =
+FORMAT(incidents[incident_date], "MMM", "en-US")
+```
+
+```dax
+Month Number =
+MONTH(incidents[incident_date])
+```
+
+The `Month Name` column is sorted by `Month Number` to ensure chronological ordering from January to December.
+
 ### Dashboard Requirements
 
 - Interactive department filtering.
@@ -145,7 +228,12 @@ The observed dashboard results matched the expected values for the tested scenar
 ### Deliverables
 
 - `dashboard/operational_risk_monitoring.pbix`
-- `dashboard/dashboard_preview.png` (pending)
+- `dashboard/dashboard_preview.png`
+- `notebooks/risk_analysis.ipynb`
+- `src/generate_data.py`
+- `src/validate_data.py`
+- Validated synthetic datasets in `data/processed/`.
+- Project documentation in `README.md`.
 
 ### Limitations
 
