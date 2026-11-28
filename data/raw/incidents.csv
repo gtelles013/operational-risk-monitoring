@@ -1,0 +1,1001 @@
+incident_id,department_id,incident_date,risk_category,severity,status,financial_loss
+INC0996,D004,2025-01-01,Cybersecurity Incident,Medium,Open,0.0
+INC0949,D006,2025-01-01,Process Failure,Critical,Closed,61707.24
+INC0488,D004,2025-01-01,Human Error,High,Closed,17103.54
+INC0409,D006,2025-01-01,Fraud,Low,Closed,0.0
+INC0482,D005,2025-01-01,Process Failure,Low,Closed,0.0
+INC0550,D005,2025-01-02,Process Failure,Low,Closed,0.0
+INC0294,D002,2025-01-02,Human Error,Low,Closed,0.0
+INC0739,D005,2025-01-02,Human Error,Medium,Closed,0.0
+INC0237,D004,2025-01-02,Process Failure,Low,Closed,0.0
+INC0622,D003,2025-01-02,Human Error,Critical,Under Investigation,46501.9
+INC0913,D003,2025-01-02,Fraud,Medium,Closed,0.0
+INC0279,D001,2025-01-03,Fraud,High,Under Investigation,19849.79
+INC0190,D002,2025-01-03,System Failure,High,Under Investigation,22134.73
+INC0763,D006,2025-01-04,Process Failure,Low,Open,0.0
+INC0175,D005,2025-01-04,Human Error,Low,Closed,0.0
+INC0070,D003,2025-01-04,Human Error,Medium,Closed,0.0
+INC0532,D001,2025-01-04,Process Failure,Medium,Open,4799.22
+INC0807,D004,2025-01-04,Process Failure,Low,Closed,9.86
+INC0682,D001,2025-01-05,Cybersecurity Incident,High,Under Investigation,23389.47
+INC0038,D005,2025-01-06,Human Error,Low,Open,0.0
+INC0121,D003,2025-01-06,System Failure,Low,Under Investigation,394.53
+INC0594,D006,2025-01-07,Human Error,Low,Open,347.52
+INC0624,D003,2025-01-07,Process Failure,High,Closed,20751.25
+INC0366,D004,2025-01-07,Human Error,Medium,Under Investigation,2147.48
+INC0652,D004,2025-01-07,Process Failure,Low,Under Investigation,0.0
+INC0529,D006,2025-01-08,Process Failure,High,Closed,19991.92
+INC0167,D002,2025-01-09,Cybersecurity Incident,High,Open,15175.86
+INC0783,D001,2025-01-09,Process Failure,Medium,Closed,0.0
+INC0744,D002,2025-01-09,External Event,Medium,Closed,0.0
+INC0399,D002,2025-01-10,System Failure,Low,Closed,0.0
+INC0180,D004,2025-01-10,Process Failure,Critical,Closed,46235.13
+INC0493,D005,2025-01-11,System Failure,Low,Closed,0.0
+INC0944,D003,2025-01-11,Process Failure,Low,Closed,0.0
+INC0590,D006,2025-01-11,Process Failure,Low,Under Investigation,298.42
+INC0300,D001,2025-01-11,Human Error,Medium,Open,2561.26
+INC0536,D001,2025-01-12,Human Error,Medium,Closed,1439.27
+INC0869,D003,2025-01-12,Human Error,High,Closed,16669.87
+INC0683,D006,2025-01-13,System Failure,Low,Closed,0.0
+INC0446,D004,2025-01-14,System Failure,Medium,Under Investigation,873.87
+INC0909,D003,2025-01-14,Cybersecurity Incident,High,Closed,13333.39
+INC0266,D004,2025-01-14,Cybersecurity Incident,Low,Under Investigation,380.15
+INC0452,D006,2025-01-15,System Failure,Medium,Closed,657.12
+INC0240,D004,2025-01-15,Process Failure,Medium,Under Investigation,0.0
+INC0099,D004,2025-01-16,Fraud,Low,Under Investigation,0.0
+INC0871,D003,2025-01-16,Human Error,Medium,Closed,1680.31
+INC0019,D006,2025-01-16,Process Failure,Medium,Under Investigation,4573.34
+INC0110,D005,2025-01-17,Process Failure,Low,Closed,225.46
+INC0806,D005,2025-01-17,System Failure,Low,Under Investigation,229.59
+INC0463,D005,2025-01-18,Process Failure,Low,Open,0.0
+INC0518,D001,2025-01-18,External Event,Low,Under Investigation,0.0
+INC0526,D002,2025-01-18,Process Failure,Low,Closed,0.0
+INC0270,D004,2025-01-18,Human Error,High,Open,20130.32
+INC0286,D006,2025-01-18,Fraud,Low,Closed,306.8
+INC0781,D006,2025-01-18,Process Failure,Low,Open,0.0
+INC0976,D002,2025-01-19,Process Failure,High,Under Investigation,6270.67
+INC0453,D003,2025-01-19,Fraud,Medium,Open,3470.53
+INC0464,D003,2025-01-19,Human Error,Medium,Under Investigation,1600.53
+INC0653,D002,2025-01-19,Process Failure,High,Under Investigation,14302.04
+INC0642,D006,2025-01-19,Process Failure,Medium,Open,2124.06
+INC0983,D004,2025-01-20,Fraud,Low,Closed,316.29
+INC0979,D003,2025-01-21,System Failure,Medium,Closed,0.0
+INC0801,D001,2025-01-21,System Failure,Critical,Open,98066.56
+INC0026,D004,2025-01-21,Human Error,Low,Open,0.0
+INC0021,D004,2025-01-21,Fraud,Medium,Closed,3381.69
+INC0267,D003,2025-01-21,Process Failure,Medium,Under Investigation,0.0
+INC0136,D002,2025-01-22,Human Error,Medium,Closed,0.0
+INC0615,D005,2025-01-22,Cybersecurity Incident,Low,Closed,0.0
+INC0351,D004,2025-01-23,Cybersecurity Incident,Low,Open,381.59
+INC0889,D001,2025-01-23,Fraud,Low,Closed,301.14
+INC0411,D002,2025-01-23,Cybersecurity Incident,Medium,Closed,0.0
+INC0470,D006,2025-01-23,Process Failure,Low,Closed,0.0
+INC0456,D004,2025-01-24,Process Failure,Medium,Closed,0.0
+INC0362,D006,2025-01-25,Human Error,Low,Under Investigation,0.0
+INC0769,D001,2025-01-25,Process Failure,High,Closed,0.0
+INC0035,D006,2025-01-25,Human Error,Low,Closed,0.0
+INC0834,D001,2025-01-27,Process Failure,High,Closed,6242.78
+INC0953,D004,2025-01-27,Cybersecurity Incident,Low,Closed,0.0
+INC0022,D003,2025-01-27,System Failure,Low,Closed,0.0
+INC0911,D005,2025-01-28,Process Failure,Medium,Closed,0.0
+INC0215,D005,2025-01-28,Process Failure,High,Open,0.0
+INC0253,D002,2025-01-28,Process Failure,Low,Under Investigation,215.98
+INC0055,D003,2025-01-28,Process Failure,Low,Closed,0.0
+INC0571,D006,2025-01-29,Human Error,Low,Closed,365.69
+INC0027,D003,2025-01-29,Fraud,High,Under Investigation,0.0
+INC0588,D001,2025-01-29,System Failure,Low,Closed,340.22
+INC0096,D002,2025-01-30,Human Error,Low,Open,0.0
+INC0851,D006,2025-01-30,Process Failure,Low,Closed,0.0
+INC0122,D005,2025-01-31,Process Failure,Low,Under Investigation,0.0
+INC0361,D006,2025-01-31,System Failure,High,Under Investigation,11342.41
+INC0256,D001,2025-01-31,Fraud,Medium,Closed,0.0
+INC0328,D001,2025-01-31,System Failure,Low,Closed,144.19
+INC0809,D003,2025-02-02,Human Error,Low,Closed,36.59
+INC0531,D004,2025-02-02,Human Error,Medium,Open,575.72
+INC0931,D004,2025-02-02,System Failure,Medium,Closed,4685.82
+INC0721,D001,2025-02-02,Process Failure,Medium,Closed,732.11
+INC0543,D002,2025-02-02,Human Error,Low,Closed,0.0
+INC0633,D003,2025-02-03,System Failure,High,Closed,0.0
+INC0690,D005,2025-02-04,Human Error,Medium,Closed,533.55
+INC0842,D004,2025-02-05,System Failure,Low,Closed,0.0
+INC0738,D003,2025-02-06,Process Failure,Medium,Closed,0.0
+INC0880,D004,2025-02-06,System Failure,Low,Closed,173.48
+INC0788,D005,2025-02-06,System Failure,Medium,Open,1284.76
+INC0289,D004,2025-02-07,Human Error,Low,Open,118.43
+INC0436,D001,2025-02-07,External Event,Critical,Closed,41130.69
+INC0359,D001,2025-02-07,System Failure,Critical,Closed,42577.5
+INC0450,D002,2025-02-07,Process Failure,Medium,Closed,4437.04
+INC0166,D005,2025-02-08,Fraud,Low,Closed,0.0
+INC0730,D004,2025-02-08,Human Error,High,Closed,24896.46
+INC0855,D002,2025-02-08,Cybersecurity Incident,Medium,Closed,0.0
+INC0827,D005,2025-02-08,Human Error,Medium,Under Investigation,3041.73
+INC0227,D005,2025-02-09,Human Error,Medium,Closed,0.0
+INC0272,D001,2025-02-09,Human Error,Medium,Closed,0.0
+INC0466,D006,2025-02-10,System Failure,Medium,Closed,0.0
+INC0489,D005,2025-02-10,Fraud,Low,Under Investigation,0.0
+INC0484,D005,2025-02-10,Process Failure,Low,Closed,0.0
+INC0538,D001,2025-02-10,System Failure,Low,Closed,0.0
+INC0867,D005,2025-02-10,Fraud,Low,Closed,0.0
+INC0816,D006,2025-02-10,Human Error,Medium,Closed,960.67
+INC0579,D006,2025-02-11,External Event,Low,Closed,387.6
+INC0321,D002,2025-02-11,Human Error,Low,Open,414.25
+INC0216,D002,2025-02-11,Human Error,Low,Closed,0.0
+INC0020,D003,2025-02-12,Human Error,Low,Under Investigation,0.0
+INC0157,D001,2025-02-13,Process Failure,Low,Open,0.0
+INC0343,D004,2025-02-13,Human Error,Medium,Under Investigation,3903.38
+INC0946,D001,2025-02-13,Fraud,Low,Closed,0.0
+INC0050,D005,2025-02-13,Process Failure,Low,Under Investigation,0.0
+INC0619,D001,2025-02-14,External Event,High,Under Investigation,22595.53
+INC0876,D004,2025-02-14,Cybersecurity Incident,Low,Closed,316.11
+INC0610,D006,2025-02-15,Human Error,Low,Under Investigation,60.29
+INC0605,D005,2025-02-15,Process Failure,Low,Closed,439.19
+INC0238,D003,2025-02-15,Human Error,Low,Under Investigation,0.0
+INC0928,D002,2025-02-15,System Failure,Medium,Closed,1570.94
+INC0005,D003,2025-02-16,System Failure,Low,Open,80.79
+INC0805,D005,2025-02-16,System Failure,Low,Open,86.08
+INC0630,D003,2025-02-16,Human Error,Low,Under Investigation,297.61
+INC0776,D006,2025-02-17,Human Error,Low,Closed,0.0
+INC0645,D005,2025-02-18,Process Failure,Low,Open,0.0
+INC0895,D005,2025-02-18,Human Error,Critical,Closed,83170.25
+INC0926,D006,2025-02-18,Process Failure,Medium,Closed,3635.18
+INC0358,D006,2025-02-19,Human Error,Medium,Closed,0.0
+INC0819,D004,2025-02-19,Human Error,Low,Closed,0.0
+INC0342,D002,2025-02-19,Cybersecurity Incident,Low,Closed,0.0
+INC0528,D001,2025-02-20,Human Error,High,Under Investigation,0.0
+INC0445,D004,2025-02-20,Process Failure,Medium,Closed,0.0
+INC0836,D005,2025-02-20,Process Failure,Medium,Closed,0.0
+INC0090,D005,2025-02-21,Human Error,Medium,Closed,0.0
+INC0187,D001,2025-02-21,Human Error,High,Closed,21138.46
+INC0963,D006,2025-02-22,System Failure,Low,Closed,64.58
+INC0063,D003,2025-02-22,Process Failure,Medium,Under Investigation,0.0
+INC0612,D003,2025-02-22,Cybersecurity Incident,High,Under Investigation,0.0
+INC0607,D002,2025-02-23,External Event,Medium,Open,0.0
+INC0935,D003,2025-02-23,System Failure,Medium,Closed,1904.81
+INC0575,D001,2025-02-24,Process Failure,Medium,Under Investigation,3336.06
+INC0104,D001,2025-02-24,Cybersecurity Incident,High,Closed,13701.76
+INC0698,D004,2025-02-24,Cybersecurity Incident,Low,Open,0.0
+INC0677,D004,2025-02-24,System Failure,Medium,Under Investigation,0.0
+INC0524,D005,2025-02-24,Cybersecurity Incident,Medium,Closed,4989.42
+INC0970,D001,2025-02-25,Human Error,Low,Open,0.0
+INC0481,D002,2025-02-25,Human Error,Medium,Closed,3156.66
+INC0537,D003,2025-02-26,Cybersecurity Incident,Medium,Under Investigation,2581.84
+INC0046,D006,2025-02-26,Human Error,Low,Closed,0.0
+INC0406,D004,2025-02-26,Process Failure,Low,Closed,0.0
+INC0229,D004,2025-02-26,Fraud,Low,Closed,255.64
+INC0655,D004,2025-02-27,Fraud,Medium,Under Investigation,0.0
+INC0947,D006,2025-02-27,Process Failure,Low,Under Investigation,479.97
+INC0854,D002,2025-02-28,Cybersecurity Incident,Low,Closed,0.0
+INC0908,D002,2025-02-28,Process Failure,Low,Closed,0.0
+INC0695,D001,2025-02-28,System Failure,High,Closed,0.0
+INC0936,D006,2025-03-01,Process Failure,Medium,Under Investigation,3595.27
+INC0778,D001,2025-03-01,Human Error,Medium,Open,0.0
+INC0556,D004,2025-03-01,Cybersecurity Incident,Medium,Closed,0.0
+INC0487,D003,2025-03-01,External Event,Medium,Closed,0.0
+INC0076,D003,2025-03-01,Human Error,Medium,Closed,4224.83
+INC0596,D005,2025-03-02,System Failure,High,Closed,0.0
+INC0637,D002,2025-03-02,Human Error,Medium,Closed,0.0
+INC0941,D005,2025-03-02,Process Failure,Critical,Open,37256.24
+INC0850,D004,2025-03-02,Cybersecurity Incident,Low,Under Investigation,0.0
+INC0078,D002,2025-03-02,Human Error,Low,Closed,0.0
+INC0433,D005,2025-03-04,Process Failure,Medium,Closed,2631.95
+INC0193,D004,2025-03-04,Fraud,Medium,Closed,0.0
+INC0616,D004,2025-03-05,Process Failure,Medium,Closed,0.0
+INC0032,D002,2025-03-05,System Failure,Medium,Open,1586.7
+INC0883,D003,2025-03-06,Human Error,Medium,Closed,680.14
+INC0405,D003,2025-03-06,Process Failure,High,Closed,12947.52
+INC0174,D005,2025-03-06,Cybersecurity Incident,Low,Closed,0.0
+INC0702,D004,2025-03-07,External Event,Medium,Under Investigation,4911.1
+INC0886,D005,2025-03-07,Human Error,Low,Open,317.09
+INC0639,D005,2025-03-08,Process Failure,High,Closed,24612.81
+INC0106,D005,2025-03-08,Cybersecurity Incident,Medium,Closed,0.0
+INC0929,D003,2025-03-08,Process Failure,Low,Open,0.0
+INC0891,D001,2025-03-09,Process Failure,Low,Open,0.0
+INC0663,D001,2025-03-09,Cybersecurity Incident,Low,Closed,0.0
+INC0432,D005,2025-03-09,System Failure,Medium,Closed,1403.0
+INC0798,D003,2025-03-09,Process Failure,Low,Closed,0.0
+INC0960,D003,2025-03-10,System Failure,High,Closed,19633.46
+INC0534,D002,2025-03-10,System Failure,Low,Under Investigation,239.61
+INC0345,D006,2025-03-10,External Event,Medium,Closed,0.0
+INC0326,D002,2025-03-10,Fraud,Critical,Closed,89833.78
+INC0651,D003,2025-03-11,Process Failure,Critical,Under Investigation,90460.41
+INC0178,D001,2025-03-11,Human Error,High,Closed,0.0
+INC0523,D002,2025-03-11,Fraud,Low,Open,0.0
+INC0113,D004,2025-03-12,System Failure,Low,Closed,0.0
+INC0115,D004,2025-03-12,External Event,Low,Closed,9.7
+INC0770,D003,2025-03-13,Cybersecurity Incident,Critical,Closed,92071.7
+INC0704,D002,2025-03-14,System Failure,High,Closed,7405.71
+INC0787,D001,2025-03-14,Human Error,Medium,Closed,0.0
+INC0085,D004,2025-03-15,External Event,Medium,Closed,0.0
+INC0364,D006,2025-03-15,Process Failure,High,Closed,18324.34
+INC0796,D002,2025-03-15,Process Failure,Medium,Closed,0.0
+INC0740,D006,2025-03-16,Cybersecurity Incident,Medium,Closed,1241.18
+INC0872,D002,2025-03-17,Human Error,Medium,Under Investigation,2993.09
+INC0474,D003,2025-03-17,Human Error,Medium,Closed,889.01
+INC0940,D004,2025-03-17,Process Failure,Low,Open,0.0
+INC0072,D002,2025-03-18,System Failure,Low,Closed,356.0
+INC0989,D002,2025-03-18,External Event,Low,Closed,0.0
+INC0745,D005,2025-03-18,System Failure,Low,Open,0.0
+INC0710,D003,2025-03-19,Process Failure,Medium,Closed,4648.65
+INC0988,D002,2025-03-19,System Failure,Medium,Closed,0.0
+INC0395,D005,2025-03-20,Cybersecurity Incident,Medium,Closed,0.0
+INC0582,D006,2025-03-20,Human Error,High,Closed,17706.68
+INC0355,D006,2025-03-22,Fraud,Low,Closed,0.0
+INC0257,D005,2025-03-23,Cybersecurity Incident,High,Open,19471.9
+INC0839,D001,2025-03-23,Cybersecurity Incident,Low,Closed,0.0
+INC0512,D005,2025-03-25,Process Failure,Low,Closed,0.0
+INC0503,D006,2025-03-25,Human Error,Critical,Open,52308.13
+INC0656,D004,2025-03-26,Human Error,High,Open,0.0
+INC0479,D004,2025-03-26,Human Error,Low,Closed,0.0
+INC0112,D005,2025-03-26,Human Error,Medium,Under Investigation,4370.03
+INC0545,D005,2025-03-26,Human Error,Medium,Under Investigation,0.0
+INC0817,D001,2025-03-27,Cybersecurity Incident,Low,Closed,0.0
+INC0291,D005,2025-03-27,Human Error,Critical,Closed,87352.16
+INC0386,D001,2025-03-27,Process Failure,Medium,Closed,4443.55
+INC0288,D004,2025-03-27,Human Error,Medium,Closed,1340.36
+INC0877,D004,2025-03-27,Process Failure,Low,Open,0.0
+INC0609,D006,2025-03-28,Human Error,Medium,Under Investigation,3571.2
+INC0308,D004,2025-03-28,System Failure,Low,Open,0.0
+INC0265,D006,2025-03-29,System Failure,Medium,Under Investigation,0.0
+INC0047,D003,2025-03-29,Process Failure,Low,Closed,347.61
+INC0709,D003,2025-03-30,Fraud,Low,Closed,151.03
+INC0786,D004,2025-03-30,Cybersecurity Incident,Medium,Closed,0.0
+INC0506,D003,2025-03-30,Human Error,Low,Closed,0.0
+INC0124,D003,2025-03-30,Process Failure,Low,Closed,0.0
+INC0251,D002,2025-03-30,Process Failure,Medium,Closed,2639.0
+INC0402,D005,2025-03-30,Process Failure,Medium,Closed,1451.03
+INC0542,D001,2025-03-30,Process Failure,Low,Closed,0.0
+INC0013,D005,2025-03-31,Human Error,Low,Closed,0.0
+INC0892,D005,2025-03-31,Cybersecurity Incident,Critical,Closed,82438.05
+INC0811,D001,2025-03-31,Process Failure,Low,Closed,481.35
+INC0107,D005,2025-03-31,Process Failure,Medium,Under Investigation,2632.93
+INC0906,D005,2025-03-31,Human Error,Medium,Closed,0.0
+INC0454,D001,2025-03-31,Fraud,Medium,Open,1001.14
+INC0515,D006,2025-04-01,Fraud,Low,Closed,0.0
+INC0563,D003,2025-04-01,Fraud,Medium,Closed,1202.04
+INC0904,D006,2025-04-01,Process Failure,Critical,Closed,93491.2
+INC0413,D002,2025-04-02,Cybersecurity Incident,Low,Closed,0.0
+INC0852,D005,2025-04-03,Fraud,Low,Under Investigation,0.0
+INC0942,D003,2025-04-03,Human Error,Low,Under Investigation,409.06
+INC0307,D002,2025-04-03,System Failure,Medium,Open,0.0
+INC0660,D002,2025-04-03,Process Failure,Low,Open,0.0
+INC0562,D001,2025-04-03,System Failure,Medium,Closed,548.39
+INC0818,D001,2025-04-03,Human Error,Medium,Under Investigation,963.19
+INC0425,D003,2025-04-04,Human Error,High,Under Investigation,0.0
+INC0179,D006,2025-04-05,Process Failure,Low,Open,479.59
+INC0804,D006,2025-04-05,System Failure,Medium,Under Investigation,0.0
+INC0502,D004,2025-04-06,External Event,Medium,Closed,1385.03
+INC0297,D006,2025-04-06,Process Failure,Medium,Closed,1916.1
+INC0621,D003,2025-04-07,Process Failure,High,Closed,14699.21
+INC0459,D006,2025-04-07,Fraud,Low,Open,0.0
+INC0701,D004,2025-04-07,Fraud,Medium,Closed,4237.86
+INC0882,D006,2025-04-07,System Failure,Low,Closed,0.0
+INC0429,D001,2025-04-08,Cybersecurity Incident,Medium,Closed,3418.31
+INC0261,D005,2025-04-08,Process Failure,Medium,Open,2622.21
+INC0673,D004,2025-04-08,Cybersecurity Incident,Low,Under Investigation,0.0
+INC0123,D004,2025-04-09,Cybersecurity Incident,Low,Under Investigation,0.0
+INC0011,D004,2025-04-09,System Failure,Low,Under Investigation,360.64
+INC0640,D006,2025-04-10,System Failure,Low,Closed,118.34
+INC0491,D006,2025-04-11,Process Failure,Critical,Closed,42750.69
+INC0322,D001,2025-04-11,Human Error,Low,Closed,0.0
+INC0794,D005,2025-04-12,System Failure,Critical,Under Investigation,89962.78
+INC0192,D004,2025-04-12,Human Error,Medium,Open,2099.14
+INC0028,D005,2025-04-13,Human Error,Low,Closed,0.0
+INC0551,D005,2025-04-13,Process Failure,Medium,Closed,0.0
+INC0999,D006,2025-04-13,Cybersecurity Incident,Critical,Under Investigation,43788.18
+INC1000,D004,2025-04-13,Human Error,Low,Under Investigation,0.0
+INC0209,D002,2025-04-14,Process Failure,Low,Open,0.0
+INC0382,D006,2025-04-14,Process Failure,Low,Closed,330.29
+INC0917,D004,2025-04-14,System Failure,Low,Closed,0.0
+INC0410,D001,2025-04-14,System Failure,High,Open,11436.58
+INC0993,D002,2025-04-15,Human Error,Low,Open,0.0
+INC0483,D002,2025-04-16,System Failure,Low,Closed,223.4
+INC0230,D002,2025-04-16,Process Failure,Medium,Closed,0.0
+INC0561,D004,2025-04-17,External Event,Medium,Closed,4219.47
+INC0114,D003,2025-04-17,Fraud,Medium,Closed,0.0
+INC0820,D006,2025-04-18,System Failure,High,Closed,7752.7
+INC0451,D006,2025-04-18,Cybersecurity Incident,Medium,Closed,1208.83
+INC0646,D002,2025-04-18,Human Error,High,Closed,9713.16
+INC0239,D002,2025-04-19,Process Failure,Low,Closed,34.17
+INC0338,D002,2025-04-19,System Failure,Low,Closed,0.0
+INC0907,D003,2025-04-19,Human Error,Critical,Closed,92826.83
+INC0862,D006,2025-04-19,External Event,Medium,Open,0.0
+INC0581,D001,2025-04-19,Fraud,Low,Closed,118.93
+INC0403,D002,2025-04-20,External Event,Medium,Closed,0.0
+INC0400,D002,2025-04-20,Human Error,Medium,Closed,2735.32
+INC0316,D004,2025-04-20,System Failure,Low,Open,0.0
+INC0601,D004,2025-04-21,Fraud,Low,Under Investigation,0.0
+INC0823,D001,2025-04-21,Human Error,Low,Closed,0.0
+INC0476,D005,2025-04-21,Human Error,Low,Closed,173.2
+INC0367,D003,2025-04-21,Process Failure,Low,Closed,14.82
+INC0155,D003,2025-04-22,Human Error,Medium,Under Investigation,4427.38
+INC0391,D005,2025-04-22,Fraud,Medium,Open,3550.57
+INC0105,D005,2025-04-22,Process Failure,Medium,Closed,1624.94
+INC0838,D002,2025-04-22,Human Error,Low,Open,0.0
+INC0186,D003,2025-04-23,Cybersecurity Incident,Low,Open,0.0
+INC0779,D002,2025-04-23,Human Error,Low,Closed,207.55
+INC0060,D005,2025-04-24,System Failure,Low,Under Investigation,0.0
+INC0821,D001,2025-04-25,Fraud,Low,Closed,96.49
+INC0014,D005,2025-04-25,External Event,Low,Closed,0.0
+INC0034,D004,2025-04-25,Fraud,Low,Under Investigation,0.0
+INC0462,D001,2025-04-25,Human Error,Medium,Closed,4354.59
+INC0586,D006,2025-04-26,Fraud,Low,Closed,0.0
+INC0177,D005,2025-04-26,Human Error,Low,Closed,0.0
+INC0604,D001,2025-04-26,Cybersecurity Incident,Medium,Under Investigation,1798.22
+INC0527,D006,2025-04-27,Human Error,High,Open,0.0
+INC0439,D001,2025-04-27,Fraud,Low,Open,0.0
+INC0756,D003,2025-04-27,System Failure,Medium,Under Investigation,0.0
+INC0576,D003,2025-04-27,Process Failure,Medium,Closed,1754.2
+INC0435,D003,2025-04-27,Process Failure,Medium,Open,0.0
+INC0404,D006,2025-04-28,Human Error,High,Closed,8636.31
+INC0950,D002,2025-04-28,Fraud,High,Under Investigation,5121.81
+INC0504,D006,2025-04-28,Human Error,High,Closed,23482.49
+INC0249,D005,2025-04-29,Fraud,Low,Closed,0.0
+INC0388,D005,2025-04-29,Human Error,Low,Closed,0.0
+INC0915,D004,2025-04-30,Process Failure,Medium,Closed,0.0
+INC0095,D006,2025-04-30,System Failure,High,Closed,15060.92
+INC0145,D006,2025-05-01,Human Error,Low,Closed,0.0
+INC0514,D005,2025-05-01,System Failure,Low,Closed,329.41
+INC0511,D006,2025-05-02,Process Failure,Medium,Closed,0.0
+INC0777,D003,2025-05-02,System Failure,Medium,Closed,4960.4
+INC0030,D003,2025-05-02,Human Error,Medium,Closed,4660.93
+INC0494,D004,2025-05-02,Cybersecurity Incident,High,Closed,5990.7
+INC0905,D003,2025-05-02,System Failure,Low,Closed,0.0
+INC0069,D001,2025-05-02,Process Failure,Low,Closed,329.38
+INC0900,D004,2025-05-04,Process Failure,Low,Under Investigation,0.0
+INC0771,D004,2025-05-04,System Failure,Low,Closed,329.22
+INC0176,D003,2025-05-04,Cybersecurity Incident,Medium,Open,637.16
+INC0142,D002,2025-05-04,Cybersecurity Incident,Low,Under Investigation,0.0
+INC0782,D004,2025-05-04,Cybersecurity Incident,Low,Closed,0.0
+INC0978,D004,2025-05-05,Fraud,Medium,Open,977.98
+INC0160,D005,2025-05-05,Cybersecurity Incident,Low,Under Investigation,0.0
+INC0330,D004,2025-05-05,Process Failure,Medium,Under Investigation,0.0
+INC0974,D003,2025-05-05,Human Error,High,Under Investigation,8564.92
+INC0793,D005,2025-05-06,Process Failure,Medium,Open,3532.51
+INC0647,D003,2025-05-06,Process Failure,Medium,Closed,2167.02
+INC0711,D005,2025-05-06,Cybersecurity Incident,Critical,Closed,71768.14
+INC0372,D004,2025-05-06,Fraud,Low,Open,362.85
+INC0357,D001,2025-05-06,Human Error,Medium,Closed,0.0
+INC0592,D006,2025-05-07,Process Failure,High,Under Investigation,22197.0
+INC0236,D005,2025-05-07,Process Failure,High,Open,0.0
+INC0407,D003,2025-05-07,External Event,Medium,Closed,0.0
+INC0383,D006,2025-05-07,Human Error,Low,Closed,0.0
+INC0757,D005,2025-05-08,Process Failure,High,Under Investigation,8503.71
+INC0312,D005,2025-05-08,Fraud,Low,Closed,0.0
+INC0363,D002,2025-05-09,System Failure,Medium,Closed,2764.21
+INC0831,D002,2025-05-10,Human Error,Low,Closed,0.0
+INC0685,D002,2025-05-11,Process Failure,Low,Under Investigation,0.0
+INC0572,D003,2025-05-12,System Failure,Medium,Open,0.0
+INC0927,D004,2025-05-12,Human Error,Medium,Closed,0.0
+INC0925,D002,2025-05-12,Process Failure,Low,Under Investigation,414.52
+INC0699,D001,2025-05-12,External Event,Low,Open,0.0
+INC0773,D001,2025-05-13,System Failure,High,Closed,6255.27
+INC0138,D001,2025-05-14,Human Error,Medium,Open,4480.75
+INC0360,D005,2025-05-14,Process Failure,Low,Closed,0.0
+INC0052,D002,2025-05-14,Process Failure,Low,Open,203.3
+INC0271,D002,2025-05-15,External Event,Medium,Closed,4002.36
+INC0937,D001,2025-05-16,Human Error,Low,Under Investigation,340.91
+INC0967,D004,2025-05-16,System Failure,Low,Closed,0.0
+INC0151,D006,2025-05-16,Process Failure,Medium,Open,4891.53
+INC0864,D005,2025-05-16,Human Error,Low,Under Investigation,0.0
+INC0044,D003,2025-05-16,System Failure,High,Closed,8231.01
+INC0857,D002,2025-05-17,Process Failure,Medium,Closed,0.0
+INC0268,D003,2025-05-17,External Event,Medium,Closed,0.0
+INC0748,D002,2025-05-18,Human Error,Low,Closed,0.0
+INC0772,D006,2025-05-18,Cybersecurity Incident,Medium,Closed,2632.7
+INC0945,D001,2025-05-19,Cybersecurity Incident,Low,Under Investigation,363.65
+INC0718,D003,2025-05-19,System Failure,Critical,Closed,51249.94
+INC0593,D002,2025-05-20,Fraud,Medium,Closed,0.0
+INC0285,D003,2025-05-20,Fraud,Low,Under Investigation,0.0
+INC0881,D001,2025-05-21,Human Error,Low,Closed,0.0
+INC0017,D004,2025-05-21,System Failure,Low,Closed,0.0
+INC0468,D004,2025-05-21,Process Failure,Medium,Under Investigation,2653.22
+INC0761,D002,2025-05-21,Human Error,Medium,Closed,679.49
+INC0159,D004,2025-05-21,Human Error,Low,Closed,366.16
+INC0385,D001,2025-05-22,External Event,Low,Under Investigation,0.0
+INC0629,D004,2025-05-22,Process Failure,Low,Closed,429.17
+INC0066,D002,2025-05-22,External Event,High,Closed,16821.55
+INC0173,D005,2025-05-23,Process Failure,Medium,Closed,1340.4
+INC0283,D005,2025-05-24,Human Error,Low,Under Investigation,1.12
+INC0352,D001,2025-05-24,Cybersecurity Incident,High,Open,6695.49
+INC0774,D005,2025-05-24,Fraud,Low,Closed,162.38
+INC0921,D006,2025-05-24,Human Error,Critical,Under Investigation,69800.19
+INC0094,D003,2025-05-24,Process Failure,Low,Closed,0.0
+INC0478,D001,2025-05-24,External Event,Low,Closed,305.95
+INC0694,D006,2025-05-25,System Failure,Critical,Closed,39257.18
+INC0754,D006,2025-05-25,Cybersecurity Incident,Low,Closed,0.0
+INC0320,D005,2025-05-25,Fraud,High,Under Investigation,15726.4
+INC0666,D005,2025-05-25,Fraud,High,Closed,8367.79
+INC0168,D002,2025-05-26,Human Error,Low,Under Investigation,0.0
+INC0847,D001,2025-05-27,Human Error,Low,Closed,0.0
+INC0302,D005,2025-05-27,System Failure,Medium,Under Investigation,0.0
+INC0956,D004,2025-05-27,External Event,Low,Closed,0.0
+INC0866,D005,2025-05-28,Fraud,Low,Under Investigation,0.0
+INC0340,D006,2025-05-29,Human Error,Low,Closed,0.0
+INC0688,D004,2025-05-29,Human Error,Medium,Closed,1949.48
+INC0131,D004,2025-05-29,External Event,Low,Closed,0.0
+INC0495,D002,2025-05-30,Human Error,High,Open,17766.8
+INC0835,D006,2025-05-30,Process Failure,Medium,Under Investigation,4118.15
+INC0875,D005,2025-05-30,Fraud,Low,Closed,0.0
+INC0762,D004,2025-05-30,Process Failure,High,Under Investigation,21855.43
+INC0252,D003,2025-05-31,Process Failure,Medium,Closed,0.0
+INC0888,D002,2025-05-31,Process Failure,High,Closed,7905.45
+INC0719,D002,2025-05-31,System Failure,Low,Closed,0.0
+INC0043,D005,2025-06-01,System Failure,Medium,Closed,0.0
+INC0584,D001,2025-06-01,Process Failure,Low,Closed,347.94
+INC0309,D002,2025-06-01,Process Failure,Medium,Closed,3128.29
+INC0191,D005,2025-06-01,Human Error,Low,Under Investigation,350.01
+INC0485,D003,2025-06-01,System Failure,High,Closed,17248.91
+INC0635,D002,2025-06-01,External Event,Medium,Closed,0.0
+INC0480,D001,2025-06-02,Human Error,High,Closed,8875.85
+INC0079,D004,2025-06-02,System Failure,Low,Closed,294.75
+INC0225,D005,2025-06-02,Process Failure,High,Open,23794.4
+INC0185,D003,2025-06-03,Process Failure,Medium,Open,0.0
+INC0678,D001,2025-06-03,Human Error,High,Closed,19524.57
+INC0374,D003,2025-06-03,Cybersecurity Incident,Low,Under Investigation,0.0
+INC0059,D005,2025-06-04,Human Error,Low,Under Investigation,0.0
+INC0333,D002,2025-06-05,Human Error,High,Open,10427.76
+INC0841,D002,2025-06-05,Process Failure,Medium,Closed,3428.6
+INC0437,D004,2025-06-05,Process Failure,Medium,Under Investigation,2586.67
+INC0687,D003,2025-06-06,Human Error,Low,Under Investigation,0.0
+INC0153,D006,2025-06-07,Process Failure,Medium,Closed,563.43
+INC0741,D005,2025-06-07,Process Failure,Low,Under Investigation,254.99
+INC0496,D003,2025-06-07,System Failure,Medium,Closed,1515.37
+INC0924,D001,2025-06-08,Human Error,Medium,Closed,3747.11
+INC0100,D001,2025-06-08,Process Failure,Low,Under Investigation,0.0
+INC0444,D003,2025-06-08,Process Failure,Medium,Closed,3587.58
+INC0039,D002,2025-06-09,Human Error,Medium,Under Investigation,0.0
+INC0992,D004,2025-06-09,System Failure,High,Closed,0.0
+INC0418,D001,2025-06-10,Human Error,Medium,Closed,1112.12
+INC0220,D006,2025-06-10,Process Failure,Low,Under Investigation,100.78
+INC0293,D006,2025-06-11,System Failure,Medium,Closed,0.0
+INC0263,D002,2025-06-12,Human Error,Medium,Open,1194.1
+INC0729,D003,2025-06-12,Process Failure,Low,Closed,0.0
+INC0184,D005,2025-06-13,Process Failure,Low,Under Investigation,0.0
+INC0092,D005,2025-06-13,System Failure,High,Closed,13548.58
+INC0643,D006,2025-06-13,Human Error,Medium,Closed,0.0
+INC0319,D006,2025-06-13,System Failure,Medium,Open,2730.44
+INC0473,D003,2025-06-13,Process Failure,Medium,Closed,1102.5
+INC0890,D002,2025-06-14,Human Error,Low,Under Investigation,0.0
+INC0057,D004,2025-06-14,Fraud,Critical,Closed,48223.9
+INC0331,D004,2025-06-14,Cybersecurity Incident,Medium,Closed,0.0
+INC0373,D003,2025-06-14,Human Error,Low,Closed,35.24
+INC0919,D002,2025-06-14,System Failure,Low,Closed,0.0
+INC0803,D004,2025-06-15,Process Failure,Low,Under Investigation,0.0
+INC0368,D002,2025-06-15,Process Failure,Low,Closed,0.0
+INC0853,D006,2025-06-15,Human Error,High,Closed,20129.38
+INC0566,D002,2025-06-15,Human Error,Low,Closed,0.0
+INC0458,D004,2025-06-16,Human Error,Low,Closed,380.04
+INC0743,D004,2025-06-16,Process Failure,Low,Closed,306.07
+INC0555,D006,2025-06-17,Process Failure,Low,Under Investigation,206.99
+INC0520,D004,2025-06-18,Process Failure,Low,Closed,37.5
+INC0213,D005,2025-06-18,System Failure,High,Closed,21394.77
+INC0248,D003,2025-06-19,Process Failure,Medium,Closed,0.0
+INC0954,D003,2025-06-19,External Event,High,Closed,0.0
+INC0075,D005,2025-06-20,Fraud,Low,Closed,0.0
+INC0768,D003,2025-06-20,Process Failure,Medium,Under Investigation,0.0
+INC0499,D006,2025-06-20,Human Error,High,Closed,13863.56
+INC0802,D002,2025-06-20,System Failure,Medium,Under Investigation,2050.27
+INC0431,D001,2025-06-21,Fraud,High,Closed,8516.99
+INC0102,D002,2025-06-21,Human Error,Low,Under Investigation,0.0
+INC0968,D002,2025-06-21,Cybersecurity Incident,Low,Under Investigation,413.32
+INC0697,D005,2025-06-21,Process Failure,High,Under Investigation,8014.88
+INC0712,D004,2025-06-21,Human Error,Low,Closed,0.0
+INC0789,D004,2025-06-22,Fraud,High,Under Investigation,8842.28
+INC0541,D005,2025-06-23,Cybersecurity Incident,Medium,Closed,3105.57
+INC0420,D004,2025-06-23,External Event,High,Closed,15243.73
+INC0799,D002,2025-06-24,System Failure,Medium,Closed,0.0
+INC0795,D003,2025-06-24,Fraud,High,Closed,15609.5
+INC0202,D006,2025-06-24,System Failure,High,Closed,16785.75
+INC0808,D001,2025-06-25,Human Error,Medium,Closed,4684.48
+INC0932,D005,2025-06-25,System Failure,Low,Closed,0.0
+INC0508,D002,2025-06-25,Human Error,High,Closed,23642.27
+INC0101,D005,2025-06-25,Process Failure,Medium,Closed,2223.49
+INC0146,D006,2025-06-26,Human Error,High,Closed,18985.42
+INC0517,D006,2025-06-26,Process Failure,Low,Closed,0.0
+INC0031,D003,2025-06-27,System Failure,Low,Closed,0.0
+INC0244,D004,2025-06-28,Process Failure,Low,Under Investigation,0.0
+INC0116,D004,2025-06-28,Process Failure,High,Closed,15729.73
+INC0492,D006,2025-06-28,Cybersecurity Incident,Low,Open,0.0
+INC0477,D006,2025-06-29,Human Error,Low,Closed,0.0
+INC0918,D005,2025-06-29,System Failure,High,Closed,0.0
+INC0814,D002,2025-06-30,Process Failure,Low,Open,0.0
+INC0549,D004,2025-06-30,Human Error,Low,Open,0.0
+INC0120,D001,2025-06-30,Fraud,Low,Under Investigation,0.0
+INC0018,D001,2025-06-30,Cybersecurity Incident,Low,Open,0.0
+INC0519,D003,2025-06-30,Process Failure,Medium,Closed,2509.62
+INC0353,D002,2025-06-30,Process Failure,Low,Open,0.0
+INC0356,D006,2025-07-01,Process Failure,Medium,Closed,0.0
+INC0162,D004,2025-07-02,System Failure,Low,Closed,0.0
+INC0008,D005,2025-07-03,Human Error,Low,Open,282.57
+INC0379,D003,2025-07-03,System Failure,Low,Closed,0.0
+INC0091,D003,2025-07-03,Process Failure,Low,Closed,0.0
+INC0053,D003,2025-07-03,Process Failure,Medium,Closed,0.0
+INC0737,D005,2025-07-03,Fraud,Low,Under Investigation,11.4
+INC0767,D004,2025-07-04,External Event,Low,Closed,0.0
+INC0152,D002,2025-07-04,Fraud,Low,Closed,0.0
+INC0241,D001,2025-07-05,Fraud,Low,Closed,446.24
+INC0051,D005,2025-07-05,System Failure,Critical,Closed,38111.42
+INC0217,D001,2025-07-05,Human Error,Low,Closed,0.0
+INC0618,D002,2025-07-05,System Failure,High,Under Investigation,8218.95
+INC0490,D004,2025-07-05,Human Error,Medium,Closed,4622.59
+INC0442,D002,2025-07-07,Process Failure,Low,Under Investigation,0.0
+INC0296,D004,2025-07-07,Human Error,Low,Closed,0.0
+INC0680,D006,2025-07-07,Human Error,Low,Open,0.0
+INC0460,D001,2025-07-08,Human Error,Medium,Closed,0.0
+INC0165,D003,2025-07-08,Process Failure,High,Closed,20660.26
+INC0583,D001,2025-07-08,Human Error,Low,Closed,0.0
+INC0720,D004,2025-07-08,Cybersecurity Incident,Medium,Closed,3116.08
+INC0916,D003,2025-07-08,Process Failure,Low,Under Investigation,0.0
+INC0207,D005,2025-07-08,System Failure,Medium,Open,554.97
+INC0015,D005,2025-07-09,Human Error,Low,Under Investigation,0.0
+INC0686,D005,2025-07-09,Process Failure,Medium,Open,0.0
+INC0010,D001,2025-07-09,Human Error,Medium,Closed,2537.47
+INC0800,D003,2025-07-10,System Failure,Medium,Under Investigation,3537.17
+INC0849,D005,2025-07-10,Human Error,Medium,Under Investigation,0.0
+INC0074,D001,2025-07-11,Fraud,High,Closed,0.0
+INC0311,D004,2025-07-11,Human Error,Critical,Closed,56106.57
+INC0665,D004,2025-07-11,Fraud,Medium,Under Investigation,3179.75
+INC0195,D006,2025-07-11,Fraud,Medium,Closed,4594.07
+INC0859,D005,2025-07-11,Process Failure,Medium,Closed,0.0
+INC0957,D003,2025-07-12,System Failure,Low,Closed,0.0
+INC0902,D001,2025-07-13,Process Failure,High,Closed,19974.75
+INC0392,D002,2025-07-13,Cybersecurity Incident,Medium,Closed,0.0
+INC0299,D002,2025-07-13,System Failure,Low,Closed,0.0
+INC0164,D003,2025-07-13,Process Failure,Low,Closed,0.0
+INC0991,D003,2025-07-13,Process Failure,Medium,Closed,2147.7
+INC0147,D001,2025-07-13,System Failure,Low,Closed,0.0
+INC0501,D001,2025-07-13,System Failure,Low,Closed,0.0
+INC0920,D004,2025-07-13,External Event,Medium,Closed,4986.62
+INC0553,D005,2025-07-14,Human Error,Medium,Under Investigation,0.0
+INC0335,D003,2025-07-14,External Event,Low,Closed,0.0
+INC0669,D006,2025-07-14,Process Failure,Medium,Closed,3483.17
+INC0341,D004,2025-07-14,Process Failure,Low,Under Investigation,198.74
+INC0958,D004,2025-07-14,Process Failure,Low,Closed,0.0
+INC0725,D005,2025-07-14,Human Error,Low,Closed,0.0
+INC0636,D005,2025-07-15,Human Error,Low,Open,0.0
+INC0901,D001,2025-07-15,System Failure,Low,Open,34.71
+INC0922,D004,2025-07-15,Human Error,Low,Closed,0.0
+INC0140,D003,2025-07-16,System Failure,High,Closed,21124.63
+INC0848,D001,2025-07-17,System Failure,Low,Closed,0.0
+INC0259,D002,2025-07-17,Human Error,Low,Closed,261.0
+INC0380,D002,2025-07-17,Human Error,Medium,Closed,1734.07
+INC0323,D004,2025-07-20,Process Failure,Low,Closed,0.0
+INC0577,D006,2025-07-20,Cybersecurity Incident,Medium,Closed,0.0
+INC0222,D003,2025-07-21,Process Failure,Medium,Closed,3836.51
+INC0625,D004,2025-07-21,Human Error,Medium,Closed,3339.63
+INC0997,D004,2025-07-21,Process Failure,Medium,Open,3484.57
+INC0497,D001,2025-07-21,Fraud,Medium,Closed,0.0
+INC0840,D006,2025-07-21,System Failure,Low,Under Investigation,0.0
+INC0258,D001,2025-07-22,Cybersecurity Incident,Medium,Under Investigation,4533.28
+INC0664,D002,2025-07-22,Process Failure,Low,Closed,0.0
+INC0084,D005,2025-07-22,Cybersecurity Incident,Low,Closed,0.0
+INC0365,D001,2025-07-22,Human Error,Medium,Under Investigation,0.0
+INC0938,D001,2025-07-22,System Failure,Low,Closed,192.1
+INC0003,D004,2025-07-23,Process Failure,Critical,Under Investigation,65379.51
+INC0129,D004,2025-07-23,System Failure,Low,Closed,0.0
+INC0565,D006,2025-07-23,Cybersecurity Incident,Medium,Closed,1737.19
+INC0412,D002,2025-07-24,External Event,Critical,Open,32978.55
+INC0387,D001,2025-07-24,System Failure,Critical,Closed,52314.6
+INC0975,D001,2025-07-24,Process Failure,Medium,Open,0.0
+INC0434,D001,2025-07-25,Process Failure,Low,Under Investigation,136.47
+INC0672,D004,2025-07-26,System Failure,Low,Closed,0.0
+INC0029,D004,2025-07-26,System Failure,Medium,Closed,0.0
+INC0189,D002,2025-07-26,Process Failure,Low,Open,21.03
+INC0544,D002,2025-07-27,Process Failure,Low,Under Investigation,0.0
+INC0455,D004,2025-07-28,Human Error,Medium,Closed,848.98
+INC0728,D001,2025-07-28,Fraud,Low,Under Investigation,0.0
+INC0759,D001,2025-07-28,Fraud,Medium,Closed,0.0
+INC0344,D004,2025-07-29,System Failure,Low,Open,0.0
+INC0631,D005,2025-07-29,Human Error,Low,Open,0.0
+INC0897,D004,2025-07-29,System Failure,Critical,Under Investigation,87207.14
+INC0765,D003,2025-07-30,Process Failure,Low,Open,0.0
+INC0627,D003,2025-07-30,Human Error,Medium,Closed,0.0
+INC0161,D006,2025-08-01,Process Failure,Low,Closed,85.93
+INC0760,D005,2025-08-01,Fraud,Medium,Under Investigation,0.0
+INC0415,D001,2025-08-02,Process Failure,Medium,Under Investigation,3538.27
+INC0791,D001,2025-08-02,Cybersecurity Incident,High,Under Investigation,18157.84
+INC0628,D003,2025-08-02,Process Failure,Low,Closed,0.0
+INC0858,D001,2025-08-02,Process Failure,Low,Closed,0.0
+INC0833,D003,2025-08-03,Human Error,Medium,Closed,0.0
+INC0156,D004,2025-08-03,Process Failure,High,Under Investigation,8529.15
+INC0118,D001,2025-08-03,Cybersecurity Incident,Low,Closed,0.0
+INC0423,D005,2025-08-03,Human Error,Medium,Closed,0.0
+INC0396,D006,2025-08-04,Process Failure,Critical,Closed,62931.87
+INC0318,D005,2025-08-04,Process Failure,Medium,Open,3415.55
+INC0546,D001,2025-08-04,Human Error,Low,Closed,0.0
+INC0608,D004,2025-08-05,Process Failure,Low,Under Investigation,0.0
+INC0644,D003,2025-08-06,Process Failure,High,Under Investigation,8181.44
+INC0350,D001,2025-08-06,Process Failure,Low,Closed,0.0
+INC0654,D005,2025-08-06,Process Failure,Medium,Under Investigation,4153.47
+INC0188,D003,2025-08-07,External Event,Medium,Closed,0.0
+INC0505,D002,2025-08-07,Cybersecurity Incident,Low,Closed,0.0
+INC0764,D006,2025-08-08,Process Failure,Low,Under Investigation,0.0
+INC0048,D006,2025-08-08,Cybersecurity Incident,Medium,Closed,0.0
+INC0580,D001,2025-08-08,Fraud,High,Open,7305.42
+INC0568,D002,2025-08-09,Process Failure,Low,Closed,0.0
+INC0873,D001,2025-08-09,External Event,Low,Open,0.0
+INC0525,D002,2025-08-09,System Failure,High,Closed,0.0
+INC0181,D006,2025-08-10,Cybersecurity Incident,Medium,Closed,0.0
+INC0952,D002,2025-08-10,Process Failure,Medium,Closed,0.0
+INC0305,D004,2025-08-11,Cybersecurity Incident,Low,Closed,0.0
+INC0662,D005,2025-08-11,System Failure,Low,Closed,3.44
+INC0758,D003,2025-08-11,External Event,Medium,Under Investigation,2649.89
+INC0135,D005,2025-08-13,External Event,Medium,Closed,0.0
+INC0829,D006,2025-08-13,Fraud,High,Closed,10225.96
+INC0554,D002,2025-08-14,Human Error,Critical,Closed,55162.68
+INC0885,D005,2025-08-14,Human Error,Medium,Closed,1976.65
+INC0846,D001,2025-08-14,System Failure,Medium,Closed,0.0
+INC0200,D006,2025-08-15,System Failure,Medium,Closed,0.0
+INC0638,D002,2025-08-15,Fraud,Low,Under Investigation,370.91
+INC0290,D003,2025-08-15,System Failure,Low,Closed,154.06
+INC0397,D001,2025-08-15,Human Error,Low,Open,0.0
+INC0661,D002,2025-08-15,Process Failure,High,Under Investigation,23387.94
+INC0540,D001,2025-08-15,Human Error,Medium,Under Investigation,3176.16
+INC0211,D002,2025-08-16,Cybersecurity Incident,Critical,Closed,64026.64
+INC0982,D005,2025-08-16,Human Error,Low,Closed,259.19
+INC0755,D004,2025-08-17,Human Error,High,Closed,23333.9
+INC0753,D001,2025-08-18,Fraud,High,Closed,5837.23
+INC0171,D001,2025-08-18,Human Error,Low,Closed,0.0
+INC0172,D001,2025-08-19,System Failure,Low,Closed,0.0
+INC0111,D002,2025-08-19,Process Failure,Medium,Under Investigation,2857.02
+INC0417,D006,2025-08-20,Human Error,Low,Closed,0.0
+INC0467,D001,2025-08-20,Human Error,High,Closed,18371.71
+INC0370,D005,2025-08-20,Human Error,Medium,Closed,1736.95
+INC0196,D001,2025-08-20,Process Failure,High,Closed,24885.57
+INC0128,D005,2025-08-21,System Failure,Low,Open,349.71
+INC0985,D004,2025-08-21,System Failure,Low,Closed,341.45
+INC0337,D006,2025-08-21,Process Failure,High,Closed,5377.03
+INC0235,D003,2025-08-21,Process Failure,Medium,Under Investigation,0.0
+INC0585,D003,2025-08-21,System Failure,Low,Closed,0.0
+INC0068,D003,2025-08-22,System Failure,Critical,Under Investigation,92889.46
+INC0994,D003,2025-08-22,Process Failure,Medium,Under Investigation,0.0
+INC0717,D004,2025-08-24,Human Error,Medium,Closed,2695.89
+INC0715,D006,2025-08-24,Human Error,High,Closed,15114.67
+INC0130,D004,2025-08-25,External Event,Low,Closed,0.0
+INC0089,D005,2025-08-26,Human Error,Medium,Closed,4092.94
+INC0887,D001,2025-08-26,Process Failure,Low,Closed,0.0
+INC0205,D003,2025-08-26,Process Failure,Low,Closed,0.0
+INC0221,D001,2025-08-26,Process Failure,Low,Under Investigation,0.0
+INC0255,D004,2025-08-26,Process Failure,Critical,Open,37422.48
+INC0224,D002,2025-08-27,System Failure,Low,Closed,0.0
+INC0398,D002,2025-08-27,Fraud,Low,Open,0.0
+INC0723,D006,2025-08-27,System Failure,Low,Closed,0.0
+INC0812,D006,2025-08-27,Human Error,High,Open,0.0
+INC0438,D006,2025-08-27,Human Error,Medium,Under Investigation,0.0
+INC0277,D003,2025-08-28,Process Failure,Medium,Closed,4437.6
+INC0693,D006,2025-08-28,Process Failure,High,Open,8963.42
+INC0981,D004,2025-08-29,Fraud,Medium,Open,0.0
+INC0597,D004,2025-08-29,Process Failure,Low,Closed,140.26
+INC0959,D006,2025-08-30,Cybersecurity Incident,Low,Open,0.0
+INC0648,D004,2025-08-31,Cybersecurity Incident,Medium,Closed,640.2
+INC0049,D005,2025-09-01,Fraud,Low,Closed,196.43
+INC0132,D004,2025-09-02,Human Error,Medium,Closed,1102.62
+INC0613,D005,2025-09-02,Cybersecurity Incident,Medium,Closed,4167.06
+INC0427,D006,2025-09-03,Process Failure,Low,Open,136.47
+INC0813,D005,2025-09-03,System Failure,Medium,Closed,2519.29
+INC0306,D001,2025-09-03,Fraud,Low,Open,0.0
+INC0424,D004,2025-09-04,Human Error,Low,Closed,311.43
+INC0274,D006,2025-09-04,System Failure,High,Closed,10462.66
+INC0329,D001,2025-09-04,Process Failure,Medium,Closed,0.0
+INC0071,D005,2025-09-04,Fraud,High,Open,23148.3
+INC0298,D003,2025-09-05,Process Failure,Low,Closed,0.0
+INC0668,D006,2025-09-05,Process Failure,Low,Open,0.0
+INC0327,D002,2025-09-05,Human Error,Low,Closed,387.92
+INC0973,D003,2025-09-06,System Failure,Low,Closed,465.83
+INC0703,D002,2025-09-06,Human Error,Low,Closed,210.84
+INC0780,D006,2025-09-07,Human Error,Low,Closed,0.0
+INC0696,D002,2025-09-07,Human Error,Low,Closed,0.0
+INC0510,D002,2025-09-07,System Failure,Medium,Under Investigation,0.0
+INC0062,D005,2025-09-08,System Failure,Low,Closed,50.48
+INC0547,D003,2025-09-08,Process Failure,Critical,Closed,42728.02
+INC0149,D005,2025-09-09,Human Error,Medium,Closed,0.0
+INC0614,D003,2025-09-10,Human Error,Medium,Closed,0.0
+INC0183,D003,2025-09-10,Process Failure,High,Closed,21310.06
+INC0472,D005,2025-09-12,Process Failure,High,Closed,11846.3
+INC0733,D006,2025-09-13,System Failure,Medium,Closed,0.0
+INC0348,D006,2025-09-13,Human Error,High,Closed,7285.26
+INC0303,D001,2025-09-13,Cybersecurity Incident,Medium,Under Investigation,4290.09
+INC0595,D002,2025-09-14,Cybersecurity Incident,Low,Open,0.0
+INC0194,D003,2025-09-14,External Event,Low,Closed,448.3
+INC0064,D006,2025-09-15,System Failure,Low,Closed,0.0
+INC0539,D004,2025-09-15,Cybersecurity Incident,Low,Under Investigation,0.0
+INC0041,D001,2025-09-15,Process Failure,Low,Closed,0.0
+INC0045,D001,2025-09-16,Process Failure,Critical,Closed,33908.28
+INC0600,D004,2025-09-16,Process Failure,Critical,Closed,41565.91
+INC0894,D006,2025-09-17,Process Failure,Medium,Closed,1223.72
+INC0077,D002,2025-09-17,Human Error,Critical,Under Investigation,62523.67
+INC0317,D005,2025-09-17,System Failure,Low,Closed,452.81
+INC0522,D001,2025-09-17,Human Error,Medium,Closed,1740.49
+INC0276,D003,2025-09-18,Human Error,Low,Closed,0.0
+INC0197,D003,2025-09-18,Process Failure,Low,Closed,0.0
+INC0332,D003,2025-09-19,Human Error,Low,Under Investigation,0.0
+INC0675,D004,2025-09-19,Cybersecurity Incident,Medium,Closed,0.0
+INC0903,D002,2025-09-20,Cybersecurity Incident,Low,Closed,0.0
+INC0750,D001,2025-09-20,Human Error,Low,Under Investigation,0.0
+INC0119,D002,2025-09-21,Process Failure,Low,Under Investigation,0.0
+INC0208,D006,2025-09-21,Human Error,Low,Open,276.76
+INC0641,D005,2025-09-21,Cybersecurity Incident,Medium,Under Investigation,0.0
+INC0598,D005,2025-09-22,Process Failure,Low,Closed,0.0
+INC0137,D004,2025-09-22,Human Error,Low,Closed,259.57
+INC0670,D001,2025-09-22,Fraud,Medium,Closed,0.0
+INC0785,D003,2025-09-23,Process Failure,Low,Closed,0.0
+INC0879,D004,2025-09-23,Human Error,Medium,Open,2414.37
+INC0033,D001,2025-09-24,Human Error,Low,Under Investigation,183.36
+INC0724,D001,2025-09-24,System Failure,Low,Closed,0.0
+INC0232,D006,2025-09-25,System Failure,Medium,Open,0.0
+INC0714,D005,2025-09-25,Fraud,Low,Closed,171.82
+INC0218,D001,2025-09-25,System Failure,High,Open,21484.78
+INC0573,D002,2025-09-25,System Failure,Medium,Under Investigation,890.36
+INC0009,D002,2025-09-25,System Failure,Low,Open,0.0
+INC0002,D005,2025-09-26,Human Error,Low,Closed,0.0
+INC0860,D005,2025-09-26,Process Failure,Medium,Open,1398.76
+INC0349,D002,2025-09-26,Human Error,Low,Closed,0.0
+INC0591,D005,2025-09-26,Process Failure,Medium,Closed,0.0
+INC0602,D005,2025-09-27,Process Failure,Medium,Open,0.0
+INC0449,D004,2025-09-27,System Failure,Medium,Under Investigation,0.0
+INC0282,D003,2025-09-27,Human Error,Low,Open,0.0
+INC0861,D006,2025-09-28,System Failure,Low,Closed,392.48
+INC0394,D004,2025-09-28,Process Failure,Low,Open,0.0
+INC0722,D006,2025-09-28,Process Failure,High,Closed,0.0
+INC0966,D004,2025-09-28,Process Failure,Medium,Open,0.0
+INC0281,D002,2025-09-28,Human Error,Low,Closed,0.0
+INC0742,D005,2025-09-29,Process Failure,High,Under Investigation,0.0
+INC0845,D001,2025-09-29,Process Failure,Low,Closed,163.94
+INC0513,D006,2025-09-29,System Failure,Low,Closed,0.0
+INC0036,D001,2025-09-29,System Failure,Medium,Closed,0.0
+INC0139,D003,2025-09-29,Process Failure,Medium,Closed,960.63
+INC0899,D001,2025-09-30,Process Failure,Medium,Open,4409.36
+INC0234,D005,2025-10-01,System Failure,High,Open,0.0
+INC0378,D005,2025-10-02,Fraud,Medium,Closed,3666.81
+INC0984,D004,2025-10-02,Process Failure,Medium,Under Investigation,4750.16
+INC0065,D003,2025-10-02,Human Error,Low,Closed,109.64
+INC0667,D004,2025-10-02,Cybersecurity Incident,High,Under Investigation,12063.76
+INC0098,D005,2025-10-03,Cybersecurity Incident,Medium,Closed,0.0
+INC0995,D004,2025-10-03,Human Error,Medium,Under Investigation,2354.47
+INC0790,D001,2025-10-03,Process Failure,Low,Closed,252.11
+INC0073,D003,2025-10-04,Human Error,Low,Closed,0.0
+INC0674,D001,2025-10-04,Process Failure,Medium,Under Investigation,0.0
+INC0868,D006,2025-10-05,Process Failure,Medium,Under Investigation,0.0
+INC0204,D005,2025-10-05,System Failure,Low,Closed,0.0
+INC0301,D003,2025-10-05,Process Failure,High,Closed,14787.18
+INC0134,D004,2025-10-06,System Failure,High,Open,19473.57
+INC0671,D006,2025-10-06,Human Error,Medium,Closed,697.36
+INC0275,D003,2025-10-06,Process Failure,High,Closed,16910.89
+INC0822,D004,2025-10-07,Human Error,Medium,Closed,4101.12
+INC0775,D006,2025-10-08,System Failure,Medium,Closed,0.0
+INC0148,D002,2025-10-08,Cybersecurity Incident,Critical,Closed,33511.37
+INC0691,D006,2025-10-09,Cybersecurity Incident,High,Open,0.0
+INC0870,D001,2025-10-09,Cybersecurity Incident,Low,Closed,0.0
+INC0058,D001,2025-10-09,Process Failure,Medium,Under Investigation,0.0
+INC0061,D006,2025-10-09,External Event,High,Closed,6464.92
+INC0339,D002,2025-10-10,Fraud,Medium,Under Investigation,0.0
+INC0558,D006,2025-10-10,Human Error,Low,Closed,0.0
+INC0825,D004,2025-10-10,System Failure,Critical,Closed,72019.15
+INC0278,D005,2025-10-10,Process Failure,Low,Closed,185.64
+INC0611,D006,2025-10-11,Process Failure,High,Closed,12747.86
+INC0469,D002,2025-10-11,System Failure,Medium,Under Investigation,0.0
+INC0914,D006,2025-10-11,Human Error,Medium,Closed,0.0
+INC0242,D004,2025-10-11,Human Error,Low,Closed,0.0
+INC0731,D005,2025-10-12,Fraud,Low,Closed,0.0
+INC0313,D001,2025-10-12,System Failure,Low,Closed,0.0
+INC0441,D006,2025-10-12,Process Failure,Critical,Under Investigation,90257.15
+INC0498,D003,2025-10-12,System Failure,Low,Closed,35.79
+INC0726,D001,2025-10-13,Process Failure,Medium,Closed,0.0
+INC0212,D005,2025-10-13,Cybersecurity Incident,Medium,Closed,0.0
+INC0416,D005,2025-10-14,Cybersecurity Incident,Low,Under Investigation,0.0
+INC0430,D005,2025-10-15,Human Error,Medium,Closed,2031.64
+INC0461,D005,2025-10-16,Cybersecurity Incident,High,Closed,10710.18
+INC0980,D004,2025-10-17,Process Failure,High,Closed,21195.38
+INC0254,D002,2025-10-17,System Failure,Medium,Closed,1034.72
+INC0617,D002,2025-10-17,Process Failure,Low,Closed,0.0
+INC0414,D001,2025-10-17,Fraud,Medium,Open,0.0
+INC0133,D001,2025-10-17,Process Failure,Critical,Open,61993.37
+INC0986,D004,2025-10-17,Fraud,Low,Open,104.8
+INC0684,D006,2025-10-18,Process Failure,Medium,Closed,0.0
+INC0736,D005,2025-10-19,System Failure,Medium,Closed,0.0
+INC0012,D006,2025-10-19,System Failure,Low,Closed,96.69
+INC0578,D004,2025-10-19,Cybersecurity Incident,High,Under Investigation,0.0
+INC0284,D003,2025-10-20,System Failure,Medium,Open,0.0
+INC0087,D001,2025-10-20,Cybersecurity Incident,Low,Under Investigation,0.0
+INC0260,D004,2025-10-20,External Event,Low,Open,0.0
+INC0749,D002,2025-10-21,Human Error,Medium,Under Investigation,2777.67
+INC0199,D003,2025-10-21,Process Failure,Low,Under Investigation,294.95
+INC0334,D005,2025-10-22,External Event,Low,Under Investigation,0.0
+INC0001,D001,2025-10-23,Process Failure,High,Closed,12142.31
+INC0219,D003,2025-10-23,System Failure,High,Under Investigation,17370.8
+INC0574,D001,2025-10-24,Cybersecurity Incident,High,Closed,0.0
+INC0426,D002,2025-10-25,Human Error,Medium,Closed,1378.14
+INC0964,D002,2025-10-26,Process Failure,Medium,Under Investigation,0.0
+INC0535,D004,2025-10-26,Process Failure,Critical,Closed,81850.13
+INC0965,D006,2025-10-26,System Failure,Low,Under Investigation,0.0
+INC0843,D006,2025-10-26,Process Failure,Low,Closed,442.83
+INC0025,D005,2025-10-27,System Failure,Medium,Under Investigation,0.0
+INC0231,D003,2025-10-27,Process Failure,Low,Closed,62.31
+INC0264,D006,2025-10-28,Fraud,Low,Closed,0.0
+INC0587,D005,2025-10-28,Human Error,Low,Closed,0.0
+INC0603,D005,2025-10-29,System Failure,Medium,Closed,0.0
+INC0923,D003,2025-10-29,Human Error,Low,Under Investigation,0.0
+INC0987,D004,2025-10-29,Process Failure,Low,Under Investigation,0.0
+INC0040,D004,2025-10-29,Process Failure,Medium,Closed,4790.39
+INC0971,D002,2025-10-30,Human Error,Medium,Closed,3085.08
+INC0097,D002,2025-11-01,Process Failure,Low,Open,0.0
+INC0933,D002,2025-11-01,Cybersecurity Incident,Medium,Closed,4902.67
+INC0865,D006,2025-11-01,System Failure,Low,Closed,0.0
+INC0650,D006,2025-11-02,Cybersecurity Incident,High,Closed,6416.01
+INC0016,D005,2025-11-02,Process Failure,Medium,Closed,0.0
+INC0080,D005,2025-11-02,Human Error,Low,Under Investigation,0.0
+INC0086,D005,2025-11-03,System Failure,Low,Under Investigation,0.0
+INC0969,D006,2025-11-03,Human Error,Medium,Closed,2918.29
+INC0125,D006,2025-11-03,Human Error,Low,Under Investigation,0.0
+INC0961,D001,2025-11-03,System Failure,Medium,Under Investigation,4234.94
+INC0659,D001,2025-11-03,Human Error,Low,Closed,0.0
+INC0500,D003,2025-11-04,System Failure,Medium,Closed,0.0
+INC0024,D006,2025-11-04,Human Error,Low,Closed,0.0
+INC0126,D004,2025-11-04,System Failure,Low,Under Investigation,0.0
+INC0093,D006,2025-11-04,Process Failure,Medium,Closed,0.0
+INC0884,D001,2025-11-05,System Failure,Low,Closed,0.0
+INC0144,D003,2025-11-05,Cybersecurity Incident,High,Open,6232.48
+INC0599,D004,2025-11-05,Cybersecurity Incident,High,Closed,18839.87
+INC0844,D001,2025-11-05,Fraud,Low,Closed,0.0
+INC0657,D005,2025-11-06,Process Failure,Low,Under Investigation,155.37
+INC0163,D003,2025-11-06,Cybersecurity Incident,Low,Open,0.0
+INC0863,D001,2025-11-06,External Event,Low,Closed,0.0
+INC0465,D001,2025-11-07,System Failure,Low,Closed,0.0
+INC0896,D004,2025-11-07,Process Failure,Low,Closed,0.0
+INC0007,D001,2025-11-07,Fraud,Medium,Closed,4683.96
+INC0548,D004,2025-11-07,Cybersecurity Incident,Low,Closed,0.0
+INC0150,D001,2025-11-07,Fraud,Low,Under Investigation,339.49
+INC0856,D006,2025-11-07,External Event,High,Under Investigation,19627.88
+INC0158,D004,2025-11-07,Process Failure,Low,Open,488.1
+INC0401,D006,2025-11-08,Human Error,Medium,Open,0.0
+INC0314,D002,2025-11-08,Process Failure,Low,Closed,75.65
+INC0552,D003,2025-11-08,Human Error,Medium,Closed,3492.07
+INC0310,D001,2025-11-08,Fraud,High,Open,21490.05
+INC0127,D001,2025-11-08,Human Error,Low,Closed,0.0
+INC0560,D006,2025-11-09,Fraud,Low,Closed,0.0
+INC0042,D005,2025-11-09,System Failure,Medium,Closed,0.0
+INC0347,D006,2025-11-09,Human Error,High,Closed,0.0
+INC0292,D002,2025-11-10,System Failure,Medium,Closed,3091.25
+INC0706,D004,2025-11-10,External Event,Medium,Under Investigation,2971.71
+INC0247,D005,2025-11-10,System Failure,Low,Under Investigation,270.92
+INC0735,D002,2025-11-11,Fraud,Low,Under Investigation,0.0
+INC0419,D002,2025-11-11,Fraud,Low,Open,0.0
+INC0486,D002,2025-11-11,Process Failure,Low,Closed,168.3
+INC0589,D006,2025-11-11,Process Failure,Medium,Closed,2135.61
+INC0280,D001,2025-11-12,System Failure,Medium,Open,1656.59
+INC0734,D005,2025-11-12,Process Failure,Low,Closed,0.0
+INC0509,D002,2025-11-12,Process Failure,Medium,Closed,0.0
+INC0521,D003,2025-11-12,Process Failure,Low,Closed,0.0
+INC0325,D006,2025-11-13,Human Error,Low,Closed,0.0
+INC0214,D003,2025-11-13,Human Error,Medium,Closed,3288.55
+INC0023,D002,2025-11-14,External Event,Low,Closed,196.36
+INC0658,D004,2025-11-15,Cybersecurity Incident,Medium,Closed,1882.41
+INC0898,D001,2025-11-16,Process Failure,Low,Closed,169.84
+INC0943,D006,2025-11-16,Human Error,High,Under Investigation,20494.05
+INC0824,D004,2025-11-16,System Failure,Critical,Open,55377.0
+INC0408,D001,2025-11-16,Process Failure,Low,Under Investigation,0.0
+INC0245,D004,2025-11-16,Human Error,Low,Open,0.0
+INC0201,D003,2025-11-17,System Failure,Low,Closed,0.0
+INC0893,D004,2025-11-17,System Failure,Medium,Closed,0.0
+INC0716,D005,2025-11-17,Cybersecurity Incident,Low,Closed,0.0
+INC0141,D006,2025-11-18,Human Error,High,Under Investigation,17288.55
+INC0792,D003,2025-11-18,Human Error,Low,Under Investigation,0.0
+INC0371,D003,2025-11-18,Process Failure,Medium,Closed,0.0
+INC0634,D003,2025-11-18,System Failure,Medium,Closed,0.0
+INC0713,D005,2025-11-18,External Event,Low,Closed,251.59
+INC0815,D005,2025-11-19,Cybersecurity Incident,Low,Closed,146.42
+INC0004,D003,2025-11-20,Process Failure,Medium,Closed,2728.85
+INC0324,D006,2025-11-20,Cybersecurity Incident,Low,Closed,0.0
+INC0375,D006,2025-11-20,External Event,Low,Closed,337.87
+INC0752,D001,2025-11-20,Process Failure,Medium,Closed,2994.34
+INC0692,D005,2025-11-21,Fraud,Low,Closed,262.4
+INC0606,D004,2025-11-21,Process Failure,Low,Open,0.0
+INC0912,D002,2025-11-21,Process Failure,Low,Closed,71.09
+INC0389,D006,2025-11-22,Fraud,Medium,Closed,4196.18
+INC0304,D006,2025-11-23,Process Failure,Medium,Closed,0.0
+INC0557,D005,2025-11-24,Fraud,Low,Closed,0.0
+INC0632,D002,2025-11-24,Fraud,Medium,Closed,0.0
+INC0471,D005,2025-11-24,Fraud,Low,Closed,0.0
+INC0384,D002,2025-11-24,External Event,Low,Closed,276.88
+INC0878,D005,2025-11-24,Human Error,Low,Closed,91.97
+INC0037,D006,2025-11-26,Human Error,High,Closed,13971.96
+INC0732,D003,2025-11-26,Process Failure,Low,Closed,0.0
+INC0826,D001,2025-11-26,Process Failure,Medium,Closed,984.6
+INC0315,D002,2025-11-26,Process Failure,Low,Under Investigation,329.26
+INC0206,D002,2025-11-26,Process Failure,Medium,Closed,0.0
+INC0428,D005,2025-11-26,Process Failure,Medium,Closed,1966.84
+INC0154,D002,2025-11-28,Process Failure,Medium,Open,1187.66
+INC0569,D004,2025-11-28,Human Error,Medium,Closed,3451.62
+INC0108,D004,2025-11-28,Human Error,Critical,Closed,25474.35
+INC0287,D001,2025-11-28,Human Error,High,Closed,16844.14
+INC0390,D001,2025-11-28,Process Failure,Low,Under Investigation,244.61
+INC0708,D004,2025-11-30,Human Error,Low,Closed,84.31
+INC0507,D004,2025-11-30,System Failure,High,Closed,0.0
+INC0170,D001,2025-12-01,Process Failure,Medium,Closed,1380.97
+INC0354,D003,2025-12-01,Human Error,Medium,Under Investigation,0.0
+INC0948,D001,2025-12-01,Fraud,Medium,Open,2090.33
+INC0951,D001,2025-12-01,External Event,Low,Closed,0.0
+INC0081,D006,2025-12-02,Process Failure,Low,Under Investigation,0.0
+INC0705,D001,2025-12-02,Human Error,Medium,Open,0.0
+INC0564,D002,2025-12-02,Fraud,Medium,Under Investigation,0.0
+INC0103,D005,2025-12-02,Cybersecurity Incident,High,Closed,5624.82
+INC0530,D006,2025-12-02,Process Failure,Medium,Closed,3580.48
+INC0972,D003,2025-12-03,External Event,Medium,Open,0.0
+INC0006,D006,2025-12-03,Human Error,High,Closed,10275.72
+INC0067,D006,2025-12-04,Human Error,Medium,Closed,0.0
+INC0679,D004,2025-12-04,Fraud,Medium,Under Investigation,1810.68
+INC0990,D005,2025-12-04,Process Failure,Medium,Closed,501.41
+INC0262,D002,2025-12-04,Human Error,Critical,Closed,93645.79
+INC0623,D001,2025-12-04,Cybersecurity Incident,Low,Closed,0.0
+INC0182,D001,2025-12-05,Process Failure,Critical,Under Investigation,63386.68
+INC0143,D002,2025-12-06,Cybersecurity Incident,Medium,Closed,0.0
+INC0516,D001,2025-12-06,Process Failure,High,Closed,19188.26
+INC0751,D006,2025-12-06,System Failure,Low,Open,0.0
+INC0273,D001,2025-12-07,Human Error,Medium,Closed,0.0
+INC0533,D001,2025-12-07,System Failure,Medium,Closed,1316.55
+INC0977,D001,2025-12-07,Human Error,Medium,Open,0.0
+INC0443,D001,2025-12-08,Process Failure,Low,Open,287.15
+INC0766,D005,2025-12-08,Process Failure,High,Closed,0.0
+INC0447,D002,2025-12-09,Fraud,Low,Closed,0.0
+INC0689,D003,2025-12-09,System Failure,Low,Closed,0.0
+INC0837,D005,2025-12-10,Process Failure,Medium,Closed,0.0
+INC0109,D003,2025-12-10,External Event,Low,Under Investigation,0.0
+INC0910,D001,2025-12-10,Fraud,Medium,Closed,4185.85
+INC0874,D001,2025-12-10,External Event,Low,Open,0.0
+INC0681,D005,2025-12-11,System Failure,High,Closed,17016.99
+INC0421,D006,2025-12-13,System Failure,Low,Closed,469.31
+INC0727,D005,2025-12-13,Human Error,Medium,Closed,2355.04
+INC0934,D004,2025-12-14,Cybersecurity Incident,High,Open,13674.7
+INC0930,D004,2025-12-14,Human Error,Medium,Closed,1358.42
+INC0269,D004,2025-12-14,Human Error,Medium,Closed,2475.94
+INC0295,D004,2025-12-14,Human Error,Low,Closed,148.19
+INC0832,D002,2025-12-14,External Event,Medium,Closed,963.23
+INC0784,D001,2025-12-15,Process Failure,Low,Under Investigation,165.91
+INC0440,D003,2025-12-15,External Event,Medium,Closed,1060.02
+INC0054,D003,2025-12-16,Process Failure,High,Closed,8124.82
+INC0083,D001,2025-12-16,Fraud,Medium,Closed,0.0
+INC0448,D006,2025-12-17,Human Error,Low,Closed,0.0
+INC0376,D001,2025-12-17,Process Failure,Low,Closed,373.05
+INC0810,D006,2025-12-17,Process Failure,Low,Closed,0.0
+INC0939,D003,2025-12-17,Process Failure,Low,Closed,276.38
+INC0223,D005,2025-12-17,Fraud,Low,Closed,0.0
+INC0700,D001,2025-12-17,System Failure,High,Closed,24977.83
+INC0210,D005,2025-12-18,Human Error,Low,Open,0.0
+INC0377,D005,2025-12-18,System Failure,High,Open,19482.14
+INC0369,D001,2025-12-18,Process Failure,Low,Open,0.0
+INC0243,D001,2025-12-18,Human Error,Low,Closed,0.0
+INC0567,D002,2025-12-20,Process Failure,Low,Closed,0.0
+INC0226,D002,2025-12-20,Fraud,Low,Closed,237.03
+INC0233,D001,2025-12-21,Process Failure,Low,Closed,365.11
+INC0955,D005,2025-12-21,Fraud,Medium,Open,0.0
+INC0649,D006,2025-12-23,Fraud,Medium,Under Investigation,0.0
+INC0250,D001,2025-12-23,Fraud,Low,Closed,0.0
+INC0797,D006,2025-12-23,System Failure,Medium,Closed,0.0
+INC0475,D004,2025-12-23,Human Error,Low,Closed,0.0
+INC0381,D001,2025-12-24,Human Error,High,Under Investigation,0.0
+INC0746,D003,2025-12-24,System Failure,Medium,Closed,4668.76
+INC0198,D001,2025-12-25,System Failure,Medium,Open,793.75
+INC0707,D001,2025-12-25,Process Failure,High,Under Investigation,17052.81
+INC0676,D005,2025-12-25,Fraud,Medium,Closed,1557.25
+INC0830,D001,2025-12-25,Human Error,Medium,Closed,3438.79
+INC0828,D006,2025-12-26,Human Error,Low,Under Investigation,146.64
+INC0203,D003,2025-12-26,Cybersecurity Incident,High,Closed,18761.23
+INC0457,D001,2025-12-26,Process Failure,Medium,Closed,0.0
+INC0393,D003,2025-12-26,Process Failure,Low,Closed,0.0
+INC0570,D004,2025-12-26,Human Error,Critical,Under Investigation,83156.83
+INC0246,D001,2025-12-26,Process Failure,Low,Closed,0.0
+INC0228,D004,2025-12-26,Human Error,Low,Under Investigation,9.12
+INC0962,D003,2025-12-27,Human Error,Critical,Open,95796.07
+INC0747,D004,2025-12-27,System Failure,Low,Under Investigation,0.0
+INC0088,D002,2025-12-28,Cybersecurity Incident,Low,Closed,259.39
+INC0620,D001,2025-12-28,Process Failure,High,Closed,11827.07
+INC0082,D003,2025-12-28,Fraud,Low,Open,0.0
+INC0998,D003,2025-12-29,Human Error,Low,Closed,161.71
+INC0626,D002,2025-12-29,System Failure,Low,Closed,181.9
+INC0422,D005,2025-12-30,Human Error,Low,Under Investigation,0.0
+INC0117,D001,2025-12-30,Process Failure,Low,Under Investigation,0.0
+INC0559,D005,2025-12-30,System Failure,Medium,Closed,3570.3
+INC0056,D001,2025-12-30,System Failure,Medium,Closed,1733.91
+INC0346,D002,2025-12-31,System Failure,Low,Closed,0.0
+INC0336,D005,2025-12-31,Fraud,Medium,Closed,4352.88
+INC0169,D003,2025-12-31,Cybersecurity Incident,Low,Open,427.24

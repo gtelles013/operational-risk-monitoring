@@ -1,0 +1,501 @@
+action_id,incident_id,action_description,created_date,due_date,completion_date,action_status
+ACT0001,INC0838,Provide staff training,2025-04-22,2025-07-17,,Overdue
+ACT0002,INC0476,Provide staff training,2025-04-21,2025-07-17,2025-07-29,Completed
+ACT0003,INC0112,Provide staff training,2025-03-26,2025-05-11,2025-04-07,Completed
+ACT0004,INC0366,Provide staff training,2025-01-07,2025-04-05,,Overdue
+ACT0005,INC0725,Provide staff training,2025-07-14,2025-08-01,2025-08-29,Completed
+ACT0006,INC0413,Review security controls,2025-04-02,2025-06-29,2025-07-10,Completed
+ACT0007,INC0314,Review internal procedures,2025-11-08,2025-12-10,,Overdue
+ACT0008,INC0487,Review contingency plan,2025-03-01,2025-03-18,,Overdue
+ACT0009,INC0753,Strengthen fraud detection,2025-08-18,2025-10-29,,Overdue
+ACT0010,INC0162,Improve system monitoring,2025-07-02,2025-08-15,2025-07-20,Completed
+ACT0011,INC0048,Review security controls,2025-08-08,2025-09-14,2025-10-21,Completed
+ACT0012,INC0466,Improve system monitoring,2025-02-10,2025-04-23,2025-04-22,Completed
+ACT0013,INC0743,Review internal procedures,2025-06-16,2025-07-26,2025-08-24,Completed
+ACT0014,INC0200,Improve system monitoring,2025-08-15,2025-10-26,,Overdue
+ACT0015,INC0905,Improve system monitoring,2025-05-02,2025-05-31,2025-07-05,Completed
+ACT0016,INC0408,Review internal procedures,2025-11-16,2025-12-07,2025-11-28,Completed
+ACT0017,INC0686,Review internal procedures,2025-07-09,2025-08-17,2025-07-30,Completed
+ACT0018,INC0363,Improve system monitoring,2025-05-09,2025-07-09,2025-07-10,Completed
+ACT0019,INC0180,Review internal procedures,2025-01-10,2025-02-11,,Overdue
+ACT0020,INC0936,Review internal procedures,2025-03-01,2025-03-26,2025-05-21,Completed
+ACT0021,INC0431,Strengthen fraud detection,2025-06-21,2025-08-31,,Overdue
+ACT0022,INC0094,Review internal procedures,2025-05-24,2025-07-15,2025-09-05,Completed
+ACT0023,INC0898,Review internal procedures,2025-11-16,2026-01-02,,In Progress
+ACT0024,INC0461,Review security controls,2025-10-16,2025-11-18,,Overdue
+ACT0025,INC0481,Provide staff training,2025-02-25,2025-03-13,2025-03-13,Completed
+ACT0026,INC0161,Review internal procedures,2025-08-01,2025-08-20,2025-11-13,Completed
+ACT0027,INC0319,Improve system monitoring,2025-06-13,2025-08-18,2025-08-01,Completed
+ACT0028,INC0788,Improve system monitoring,2025-02-06,2025-02-27,2025-05-10,Completed
+ACT0029,INC0981,Strengthen fraud detection,2025-08-29,2025-10-01,2025-12-24,Completed
+ACT0030,INC0859,Review internal procedures,2025-07-11,2025-10-03,2025-10-05,Completed
+ACT0031,INC0122,Review internal procedures,2025-01-31,2025-03-13,2025-05-22,Completed
+ACT0032,INC0520,Review internal procedures,2025-06-18,2025-08-28,2025-06-24,Completed
+ACT0033,INC0591,Review internal procedures,2025-09-26,2025-11-06,2025-10-20,Completed
+ACT0034,INC0404,Provide staff training,2025-04-28,2025-07-22,,Overdue
+ACT0035,INC0592,Review internal procedures,2025-05-07,2025-07-23,2025-07-13,Completed
+ACT0036,INC0227,Provide staff training,2025-02-09,2025-03-31,2025-02-27,Completed
+ACT0037,INC0704,Improve system monitoring,2025-03-14,2025-05-20,2025-06-10,Completed
+ACT0038,INC0457,Review internal procedures,2025-12-26,2026-02-10,,In Progress
+ACT0039,INC0758,Review contingency plan,2025-08-11,2025-11-05,2025-12-08,Completed
+ACT0040,INC0850,Review security controls,2025-03-02,2025-04-13,2025-03-25,Completed
+ACT0041,INC0541,Review security controls,2025-06-23,2025-09-09,,Overdue
+ACT0042,INC0432,Improve system monitoring,2025-03-09,2025-05-09,2025-06-17,Completed
+ACT0043,INC0100,Review internal procedures,2025-06-08,2025-08-10,,Overdue
+ACT0044,INC0090,Provide staff training,2025-02-21,2025-04-03,2025-05-23,Completed
+ACT0045,INC0305,Review security controls,2025-08-11,2025-10-28,,Overdue
+ACT0046,INC0365,Provide staff training,2025-07-22,2025-10-01,,Overdue
+ACT0047,INC0982,Provide staff training,2025-08-16,2025-10-31,,Overdue
+ACT0048,INC0444,Review internal procedures,2025-06-08,2025-08-22,2025-10-04,Completed
+ACT0049,INC0382,Review internal procedures,2025-04-14,2025-05-10,,Overdue
+ACT0050,INC0906,Provide staff training,2025-03-31,2025-06-20,,Overdue
+ACT0051,INC0745,Improve system monitoring,2025-03-18,2025-06-04,2025-06-15,Completed
+ACT0052,INC0225,Review internal procedures,2025-06-02,2025-07-05,2025-06-22,Completed
+ACT0053,INC0184,Review internal procedures,2025-06-13,2025-09-10,,Overdue
+ACT0054,INC0813,Improve system monitoring,2025-09-03,2025-10-28,2025-12-18,Completed
+ACT0055,INC0286,Strengthen fraud detection,2025-01-18,2025-02-26,2025-02-06,Completed
+ACT0056,INC0551,Review internal procedures,2025-04-13,2025-05-14,2025-07-24,Completed
+ACT0057,INC0127,Provide staff training,2025-11-08,2025-12-20,2025-11-25,Completed
+ACT0058,INC0951,Review contingency plan,2025-12-01,2025-12-18,,Overdue
+ACT0059,INC0516,Review internal procedures,2025-12-06,2026-02-11,,In Progress
+ACT0060,INC0476,Provide staff training,2025-04-21,2025-06-28,2025-05-13,Completed
+ACT0061,INC0895,Provide staff training,2025-02-18,2025-04-24,,Overdue
+ACT0062,INC0651,Review internal procedures,2025-03-11,2025-05-06,2025-03-29,Completed
+ACT0063,INC0928,Improve system monitoring,2025-02-15,2025-03-29,2025-04-26,Completed
+ACT0064,INC0083,Strengthen fraud detection,2025-12-16,2026-02-24,,In Progress
+ACT0065,INC0713,Review contingency plan,2025-11-18,2026-02-07,,In Progress
+ACT0066,INC0025,Improve system monitoring,2025-10-27,2025-11-17,,Overdue
+ACT0067,INC0860,Review internal procedures,2025-09-26,2025-11-09,2025-11-19,Completed
+ACT0068,INC0771,Improve system monitoring,2025-05-04,2025-08-02,2025-06-20,Completed
+ACT0069,INC0802,Improve system monitoring,2025-06-20,2025-09-08,2025-06-30,Completed
+ACT0070,INC0465,Improve system monitoring,2025-11-07,2026-02-05,,In Progress
+ACT0071,INC0603,Improve system monitoring,2025-10-29,2025-11-26,2025-12-03,Completed
+ACT0072,INC0490,Provide staff training,2025-07-05,2025-08-24,2025-07-24,Completed
+ACT0073,INC0844,Strengthen fraud detection,2025-11-05,2025-11-29,2025-12-12,Completed
+ACT0074,INC0782,Review security controls,2025-05-04,2025-07-23,2025-05-11,Completed
+ACT0075,INC0131,Review contingency plan,2025-05-29,2025-07-22,2025-09-17,Completed
+ACT0076,INC0163,Review security controls,2025-11-06,2025-12-09,,Overdue
+ACT0077,INC0151,Review internal procedures,2025-05-16,2025-06-06,2025-07-02,Completed
+ACT0078,INC0995,Provide staff training,2025-10-03,2025-12-13,,Overdue
+ACT0079,INC0643,Provide staff training,2025-06-13,2025-08-28,2025-08-10,Completed
+ACT0080,INC0338,Improve system monitoring,2025-04-19,2025-07-09,,Overdue
+ACT0081,INC0395,Review security controls,2025-03-20,2025-06-16,2025-04-14,Completed
+ACT0082,INC0350,Review internal procedures,2025-08-06,2025-10-21,2025-09-13,Completed
+ACT0083,INC0697,Review internal procedures,2025-06-21,2025-09-03,2025-09-19,Completed
+ACT0084,INC0773,Improve system monitoring,2025-05-13,2025-07-28,2025-06-12,Completed
+ACT0085,INC0036,Improve system monitoring,2025-09-29,2025-12-28,,Overdue
+ACT0086,INC0949,Review internal procedures,2025-01-01,2025-02-20,2025-02-24,Completed
+ACT0087,INC0531,Provide staff training,2025-02-02,2025-04-15,2025-03-25,Completed
+ACT0088,INC0210,Provide staff training,2025-12-18,2026-03-05,,In Progress
+ACT0089,INC0277,Review internal procedures,2025-08-28,2025-09-20,2025-12-03,Completed
+ACT0090,INC0669,Review internal procedures,2025-07-14,2025-09-19,2025-07-19,Completed
+ACT0091,INC0175,Provide staff training,2025-01-04,2025-02-13,2025-04-06,Completed
+ACT0092,INC0156,Review internal procedures,2025-08-03,2025-08-28,2025-11-06,Completed
+ACT0093,INC0333,Provide staff training,2025-06-05,2025-07-02,2025-09-13,Completed
+ACT0094,INC0118,Review security controls,2025-08-03,2025-08-26,,Overdue
+ACT0095,INC0452,Improve system monitoring,2025-01-15,2025-04-08,,Overdue
+ACT0096,INC0341,Review internal procedures,2025-07-14,2025-09-25,,Overdue
+ACT0097,INC0975,Review internal procedures,2025-07-24,2025-08-15,2025-09-21,Completed
+ACT0098,INC0230,Review internal procedures,2025-04-16,2025-06-17,2025-06-05,Completed
+ACT0099,INC0976,Review internal procedures,2025-01-19,2025-03-25,2025-04-29,Completed
+ACT0100,INC0797,Improve system monitoring,2025-12-23,2026-02-15,,In Progress
+ACT0101,INC0332,Provide staff training,2025-09-19,2025-11-19,2025-11-29,Completed
+ACT0102,INC0135,Review contingency plan,2025-08-13,2025-11-04,2025-08-29,Completed
+ACT0103,INC0058,Review internal procedures,2025-10-09,2025-12-02,2025-11-19,Completed
+ACT0104,INC0132,Provide staff training,2025-09-02,2025-11-06,,Overdue
+ACT0105,INC0630,Provide staff training,2025-02-16,2025-04-15,,Overdue
+ACT0106,INC0319,Improve system monitoring,2025-06-13,2025-07-28,,Overdue
+ACT0107,INC0752,Review internal procedures,2025-11-20,2026-02-10,,In Progress
+ACT0108,INC0410,Improve system monitoring,2025-04-14,2025-05-30,2025-06-08,Completed
+ACT0109,INC0475,Provide staff training,2025-12-23,2026-03-08,,In Progress
+ACT0110,INC0267,Review internal procedures,2025-01-21,2025-03-22,2025-03-30,Completed
+ACT0111,INC0249,Strengthen fraud detection,2025-04-29,2025-07-05,,Overdue
+ACT0112,INC0974,Provide staff training,2025-05-05,2025-07-16,2025-08-16,Completed
+ACT0113,INC0952,Review internal procedures,2025-08-10,2025-10-19,2025-11-12,Completed
+ACT0114,INC0850,Review security controls,2025-03-02,2025-04-28,2025-04-02,Completed
+ACT0115,INC0817,Review security controls,2025-03-27,2025-05-27,2025-05-01,Completed
+ACT0116,INC0438,Provide staff training,2025-08-27,2025-10-19,2025-09-04,Completed
+ACT0117,INC0209,Review internal procedures,2025-04-14,2025-05-24,2025-05-31,Completed
+ACT0118,INC0141,Provide staff training,2025-11-18,2026-01-27,,In Progress
+ACT0119,INC0658,Review security controls,2025-11-15,2026-02-04,,In Progress
+ACT0120,INC0400,Provide staff training,2025-04-20,2025-06-27,2025-05-10,Completed
+ACT0121,INC0380,Provide staff training,2025-07-17,2025-09-28,2025-10-06,Completed
+ACT0122,INC0915,Review internal procedures,2025-04-30,2025-07-17,2025-07-10,Completed
+ACT0123,INC0176,Review security controls,2025-05-04,2025-06-15,2025-06-05,Completed
+ACT0124,INC0132,Provide staff training,2025-09-02,2025-09-21,,Overdue
+ACT0125,INC0820,Improve system monitoring,2025-04-18,2025-05-28,2025-05-05,Completed
+ACT0126,INC0612,Review security controls,2025-02-22,2025-05-05,,Overdue
+ACT0127,INC0562,Improve system monitoring,2025-04-03,2025-06-18,2025-07-02,Completed
+ACT0128,INC0143,Review security controls,2025-12-06,2026-01-29,,In Progress
+ACT0129,INC0562,Improve system monitoring,2025-04-03,2025-06-16,2025-07-19,Completed
+ACT0130,INC0831,Provide staff training,2025-05-10,2025-05-30,2025-06-30,Completed
+ACT0131,INC0290,Improve system monitoring,2025-08-15,2025-10-17,,Overdue
+ACT0132,INC0788,Improve system monitoring,2025-02-06,2025-04-13,2025-02-28,Completed
+ACT0133,INC0701,Strengthen fraud detection,2025-04-07,2025-05-30,2025-07-28,Completed
+ACT0134,INC0637,Provide staff training,2025-03-02,2025-05-10,2025-04-22,Completed
+ACT0135,INC0679,Strengthen fraud detection,2025-12-04,2026-01-25,,In Progress
+ACT0136,INC0273,Provide staff training,2025-12-07,2026-01-30,,In Progress
+ACT0137,INC0674,Review internal procedures,2025-10-04,2025-12-03,,Overdue
+ACT0138,INC0811,Review internal procedures,2025-03-31,2025-06-14,2025-07-14,Completed
+ACT0139,INC0181,Review security controls,2025-08-10,2025-09-12,,Overdue
+ACT0140,INC0438,Provide staff training,2025-08-27,2025-10-03,2025-10-27,Completed
+ACT0141,INC0023,Review contingency plan,2025-11-14,2025-12-30,,Overdue
+ACT0142,INC0524,Review security controls,2025-02-24,2025-03-26,,Overdue
+ACT0143,INC0394,Review internal procedures,2025-09-28,2025-11-07,2025-10-05,Completed
+ACT0144,INC0960,Improve system monitoring,2025-03-10,2025-04-20,2025-04-17,Completed
+ACT0145,INC0664,Review internal procedures,2025-07-22,2025-08-29,2025-10-03,Completed
+ACT0146,INC0141,Provide staff training,2025-11-18,2026-01-03,2025-12-08,Completed
+ACT0147,INC0026,Provide staff training,2025-01-21,2025-03-15,2025-03-05,Completed
+ACT0148,INC0063,Review internal procedures,2025-02-22,2025-04-30,2025-06-13,Completed
+ACT0149,INC0587,Provide staff training,2025-10-28,2025-12-05,,Overdue
+ACT0150,INC0682,Review security controls,2025-01-05,2025-03-25,,Overdue
+ACT0151,INC0696,Provide staff training,2025-09-07,2025-10-28,2025-10-31,Completed
+ACT0152,INC0120,Strengthen fraud detection,2025-06-30,2025-09-07,2025-07-06,Completed
+ACT0153,INC0782,Review security controls,2025-05-04,2025-05-27,,Overdue
+ACT0154,INC0589,Review internal procedures,2025-11-11,2025-12-09,2025-12-07,Completed
+ACT0155,INC0401,Provide staff training,2025-11-08,2025-12-27,2025-11-24,Completed
+ACT0156,INC0576,Review internal procedures,2025-04-27,2025-06-08,2025-08-04,Completed
+ACT0157,INC0482,Review internal procedures,2025-01-01,2025-02-22,2025-01-20,Completed
+ACT0158,INC0610,Provide staff training,2025-02-15,2025-03-14,2025-04-21,Completed
+ACT0159,INC0730,Provide staff training,2025-02-08,2025-03-30,2025-05-05,Completed
+ACT0160,INC0393,Review internal procedures,2025-12-26,2026-03-03,,In Progress
+ACT0161,INC0858,Review internal procedures,2025-08-02,2025-10-11,2025-10-21,Completed
+ACT0162,INC0274,Improve system monitoring,2025-09-04,2025-10-07,2025-10-20,Completed
+ACT0163,INC0291,Provide staff training,2025-03-27,2025-05-07,2025-07-13,Completed
+ACT0164,INC0552,Provide staff training,2025-11-08,2026-01-01,2025-11-20,Completed
+ACT0165,INC0724,Improve system monitoring,2025-09-24,2025-11-17,,Overdue
+ACT0166,INC0995,Provide staff training,2025-10-03,2025-12-17,,Overdue
+ACT0167,INC0520,Review internal procedures,2025-06-18,2025-08-01,,Overdue
+ACT0168,INC0064,Improve system monitoring,2025-09-15,2025-11-19,2025-10-12,Completed
+ACT0169,INC0147,Improve system monitoring,2025-07-13,2025-10-03,2025-08-07,Completed
+ACT0170,INC0718,Improve system monitoring,2025-05-19,2025-06-25,2025-05-27,Completed
+ACT0171,INC0791,Review security controls,2025-08-02,2025-10-18,2025-08-20,Completed
+ACT0172,INC0756,Improve system monitoring,2025-04-27,2025-06-06,,Overdue
+ACT0173,INC0440,Review contingency plan,2025-12-15,2026-01-24,,In Progress
+ACT0174,INC0598,Review internal procedures,2025-09-22,2025-11-25,2025-10-06,Completed
+ACT0175,INC0966,Review internal procedures,2025-09-28,2025-11-29,,Overdue
+ACT0176,INC0598,Review internal procedures,2025-09-22,2025-11-17,2025-10-08,Completed
+ACT0177,INC0293,Improve system monitoring,2025-06-11,2025-07-13,,Overdue
+ACT0178,INC0832,Review contingency plan,2025-12-14,2026-01-05,,In Progress
+ACT0179,INC0364,Review internal procedures,2025-03-15,2025-06-07,2025-05-19,Completed
+ACT0180,INC0664,Review internal procedures,2025-07-22,2025-10-11,2025-09-22,Completed
+ACT0181,INC0411,Review security controls,2025-01-23,2025-04-15,2025-02-09,Completed
+ACT0182,INC0451,Review security controls,2025-04-18,2025-06-10,2025-05-21,Completed
+ACT0183,INC0565,Review security controls,2025-07-23,2025-10-13,2025-11-03,Completed
+ACT0184,INC0508,Provide staff training,2025-06-25,2025-08-14,2025-08-09,Completed
+ACT0185,INC0910,Strengthen fraud detection,2025-12-10,2025-12-30,2025-12-18,Completed
+ACT0186,INC0568,Review internal procedures,2025-08-09,2025-09-08,2025-11-06,Completed
+ACT0187,INC0340,Provide staff training,2025-05-29,2025-07-03,,Overdue
+ACT0188,INC0635,Review contingency plan,2025-06-01,2025-07-14,2025-06-13,Completed
+ACT0189,INC0048,Review security controls,2025-08-08,2025-11-02,2025-08-18,Completed
+ACT0190,INC0986,Strengthen fraud detection,2025-10-17,2025-11-26,2025-11-04,Completed
+ACT0191,INC0491,Review internal procedures,2025-04-11,2025-06-11,2025-04-21,Completed
+ACT0192,INC0728,Strengthen fraud detection,2025-07-28,2025-09-01,,Overdue
+ACT0193,INC0565,Review security controls,2025-07-23,2025-09-24,2025-08-12,Completed
+ACT0194,INC0622,Provide staff training,2025-01-02,2025-03-01,2025-03-18,Completed
+ACT0195,INC0170,Review internal procedures,2025-12-01,2025-12-27,,Overdue
+ACT0196,INC0084,Review security controls,2025-07-22,2025-09-10,,Overdue
+ACT0197,INC0251,Review internal procedures,2025-03-30,2025-04-22,,Overdue
+ACT0198,INC0982,Provide staff training,2025-08-16,2025-11-06,2025-10-03,Completed
+ACT0199,INC0329,Review internal procedures,2025-09-04,2025-11-11,2025-10-28,Completed
+ACT0200,INC0951,Review contingency plan,2025-12-01,2026-02-25,2025-12-13,Completed
+ACT0201,INC0300,Provide staff training,2025-01-11,2025-04-02,2025-01-22,Completed
+ACT0202,INC0131,Review contingency plan,2025-05-29,2025-06-29,2025-08-04,Completed
+ACT0203,INC0616,Review internal procedures,2025-03-05,2025-05-12,,Overdue
+ACT0204,INC0565,Review security controls,2025-07-23,2025-08-14,2025-10-10,Completed
+ACT0205,INC0120,Strengthen fraud detection,2025-06-30,2025-09-26,2025-08-18,Completed
+ACT0206,INC0499,Provide staff training,2025-06-20,2025-09-02,2025-07-11,Completed
+ACT0207,INC0393,Review internal procedures,2025-12-26,2026-03-02,,In Progress
+ACT0208,INC0800,Improve system monitoring,2025-07-10,2025-10-08,2025-09-17,Completed
+ACT0209,INC0340,Provide staff training,2025-05-29,2025-08-16,2025-08-28,Completed
+ACT0210,INC0351,Review security controls,2025-01-23,2025-04-13,2025-02-19,Completed
+ACT0211,INC0483,Improve system monitoring,2025-04-16,2025-05-08,2025-06-23,Completed
+ACT0212,INC0384,Review contingency plan,2025-11-24,2025-12-10,,Overdue
+ACT0213,INC0184,Review internal procedures,2025-06-13,2025-09-09,2025-07-19,Completed
+ACT0214,INC0708,Provide staff training,2025-11-30,2026-01-03,,In Progress
+ACT0215,INC0849,Provide staff training,2025-07-10,2025-08-26,2025-10-06,Completed
+ACT0216,INC0335,Review contingency plan,2025-07-14,2025-08-01,2025-09-06,Completed
+ACT0217,INC0225,Review internal procedures,2025-06-02,2025-08-03,2025-09-17,Completed
+ACT0218,INC0140,Improve system monitoring,2025-07-16,2025-10-01,2025-11-10,Completed
+ACT0219,INC0615,Review security controls,2025-01-22,2025-04-10,,Overdue
+ACT0220,INC0653,Review internal procedures,2025-01-19,2025-03-19,2025-05-17,Completed
+ACT0221,INC0802,Improve system monitoring,2025-06-20,2025-08-24,2025-06-25,Completed
+ACT0222,INC0833,Provide staff training,2025-08-03,2025-09-26,,Overdue
+ACT0223,INC0341,Review internal procedures,2025-07-14,2025-08-31,,Overdue
+ACT0224,INC0225,Review internal procedures,2025-06-02,2025-07-29,2025-07-19,Completed
+ACT0225,INC0451,Review security controls,2025-04-18,2025-07-13,2025-08-09,Completed
+ACT0226,INC0332,Provide staff training,2025-09-19,2025-10-23,,Overdue
+ACT0227,INC0608,Review internal procedures,2025-08-05,2025-09-24,2025-10-20,Completed
+ACT0228,INC0806,Improve system monitoring,2025-01-17,2025-03-18,2025-01-31,Completed
+ACT0229,INC0092,Improve system monitoring,2025-06-13,2025-08-10,2025-08-16,Completed
+ACT0230,INC0675,Review security controls,2025-09-19,2025-10-06,,Overdue
+ACT0231,INC0430,Provide staff training,2025-10-15,2025-11-20,2025-12-14,Completed
+ACT0232,INC0917,Improve system monitoring,2025-04-14,2025-06-17,2025-05-19,Completed
+ACT0233,INC0679,Strengthen fraud detection,2025-12-04,2026-02-09,,In Progress
+ACT0234,INC0715,Provide staff training,2025-08-24,2025-11-02,,Overdue
+ACT0235,INC0687,Provide staff training,2025-06-06,2025-09-04,2025-08-14,Completed
+ACT0236,INC0638,Strengthen fraud detection,2025-08-15,2025-10-20,,Overdue
+ACT0237,INC0898,Review internal procedures,2025-11-16,2026-01-14,2025-11-29,Completed
+ACT0238,INC0479,Provide staff training,2025-03-26,2025-05-05,,Overdue
+ACT0239,INC0607,Review contingency plan,2025-02-23,2025-04-07,,Overdue
+ACT0240,INC0496,Improve system monitoring,2025-06-07,2025-08-23,2025-07-26,Completed
+ACT0241,INC0027,Strengthen fraud detection,2025-01-29,2025-03-20,2025-04-21,Completed
+ACT0242,INC0144,Review security controls,2025-11-05,2026-01-13,2025-11-25,Completed
+ACT0243,INC0250,Strengthen fraud detection,2025-12-23,2026-01-16,,In Progress
+ACT0244,INC0644,Review internal procedures,2025-08-06,2025-08-30,2025-11-19,Completed
+ACT0245,INC0828,Provide staff training,2025-12-26,2026-01-26,,In Progress
+ACT0246,INC0889,Strengthen fraud detection,2025-01-23,2025-02-21,,Overdue
+ACT0247,INC0211,Review security controls,2025-08-16,2025-10-16,2025-09-16,Completed
+ACT0248,INC0100,Review internal procedures,2025-06-08,2025-08-10,,Overdue
+ACT0249,INC0322,Provide staff training,2025-04-11,2025-06-07,2025-06-13,Completed
+ACT0250,INC0838,Provide staff training,2025-04-22,2025-05-28,2025-06-08,Completed
+ACT0251,INC0501,Improve system monitoring,2025-07-13,2025-09-09,2025-08-02,Completed
+ACT0252,INC0370,Provide staff training,2025-08-20,2025-09-13,2025-11-12,Completed
+ACT0253,INC0947,Review internal procedures,2025-02-27,2025-04-18,2025-03-24,Completed
+ACT0254,INC0873,Review contingency plan,2025-08-09,2025-09-04,,Overdue
+ACT0255,INC0262,Provide staff training,2025-12-04,2025-12-24,,Overdue
+ACT0256,INC0913,Strengthen fraud detection,2025-01-02,2025-01-29,2025-01-14,Completed
+ACT0257,INC0716,Review security controls,2025-11-17,2025-12-10,,Overdue
+ACT0258,INC0654,Review internal procedures,2025-08-06,2025-09-26,,Overdue
+ACT0259,INC0900,Review internal procedures,2025-05-04,2025-06-29,2025-07-07,Completed
+ACT0260,INC0282,Provide staff training,2025-09-27,2025-11-27,,Overdue
+ACT0261,INC0952,Review internal procedures,2025-08-10,2025-09-27,2025-12-05,Completed
+ACT0262,INC0061,Review contingency plan,2025-10-09,2025-11-06,2025-10-14,Completed
+ACT0263,INC0055,Review internal procedures,2025-01-28,2025-02-13,2025-05-22,Completed
+ACT0264,INC0642,Review internal procedures,2025-01-19,2025-03-29,,Overdue
+ACT0265,INC0196,Review internal procedures,2025-08-20,2025-11-17,2025-08-29,Completed
+ACT0266,INC0316,Improve system monitoring,2025-04-20,2025-05-26,2025-05-08,Completed
+ACT0267,INC0709,Strengthen fraud detection,2025-03-30,2025-04-29,,Overdue
+ACT0268,INC0043,Improve system monitoring,2025-06-01,2025-07-09,2025-07-09,Completed
+ACT0269,INC0218,Improve system monitoring,2025-09-25,2025-10-26,2025-11-07,Completed
+ACT0270,INC0193,Strengthen fraud detection,2025-03-04,2025-04-04,2025-05-22,Completed
+ACT0271,INC0381,Provide staff training,2025-12-24,2026-02-14,,In Progress
+ACT0272,INC0719,Improve system monitoring,2025-05-31,2025-08-13,2025-08-28,Completed
+ACT0273,INC0607,Review contingency plan,2025-02-23,2025-05-03,2025-04-03,Completed
+ACT0274,INC0456,Review internal procedures,2025-01-24,2025-04-21,,Overdue
+ACT0275,INC0706,Review contingency plan,2025-11-10,2025-12-22,2025-12-16,Completed
+ACT0276,INC0489,Strengthen fraud detection,2025-02-10,2025-04-03,2025-03-25,Completed
+ACT0277,INC0252,Review internal procedures,2025-05-31,2025-07-13,2025-09-10,Completed
+ACT0278,INC0648,Review security controls,2025-08-31,2025-09-18,2025-10-03,Completed
+ACT0279,INC0152,Strengthen fraud detection,2025-07-04,2025-08-17,,Overdue
+ACT0280,INC0179,Review internal procedures,2025-04-05,2025-05-09,2025-07-29,Completed
+ACT0281,INC0730,Provide staff training,2025-02-08,2025-03-31,2025-04-29,Completed
+ACT0282,INC0903,Review security controls,2025-09-20,2025-10-17,2025-10-17,Completed
+ACT0283,INC0101,Review internal procedures,2025-06-25,2025-09-04,2025-10-08,Completed
+ACT0284,INC0463,Review internal procedures,2025-01-18,2025-04-07,2025-02-13,Completed
+ACT0285,INC0032,Improve system monitoring,2025-03-05,2025-06-01,,Overdue
+ACT0286,INC0222,Review internal procedures,2025-07-21,2025-08-11,2025-09-15,Completed
+ACT0287,INC0936,Review internal procedures,2025-03-01,2025-03-24,2025-05-25,Completed
+ACT0288,INC0159,Provide staff training,2025-05-21,2025-08-17,2025-06-16,Completed
+ACT0289,INC0946,Strengthen fraud detection,2025-02-13,2025-05-03,2025-05-16,Completed
+ACT0290,INC0284,Improve system monitoring,2025-10-20,2025-12-18,2025-11-12,Completed
+ACT0291,INC0661,Review internal procedures,2025-08-15,2025-09-23,2025-11-18,Completed
+ACT0292,INC0416,Review security controls,2025-10-14,2025-12-07,2025-10-30,Completed
+ACT0293,INC0286,Strengthen fraud detection,2025-01-18,2025-03-14,2025-03-17,Completed
+ACT0294,INC0967,Improve system monitoring,2025-05-16,2025-08-03,,Overdue
+ACT0295,INC0459,Strengthen fraud detection,2025-04-07,2025-06-01,2025-05-12,Completed
+ACT0296,INC0829,Strengthen fraud detection,2025-08-13,2025-08-30,,Overdue
+ACT0297,INC0865,Improve system monitoring,2025-11-01,2026-01-08,,In Progress
+ACT0298,INC0112,Provide staff training,2025-03-26,2025-06-08,2025-06-14,Completed
+ACT0299,INC0339,Strengthen fraud detection,2025-10-10,2025-11-16,,Overdue
+ACT0300,INC0029,Improve system monitoring,2025-07-26,2025-08-18,2025-10-28,Completed
+ACT0301,INC0080,Provide staff training,2025-11-02,2025-11-27,,Overdue
+ACT0302,INC0055,Review internal procedures,2025-01-28,2025-04-16,2025-03-11,Completed
+ACT0303,INC0082,Strengthen fraud detection,2025-12-28,2026-02-15,,In Progress
+ACT0304,INC0333,Provide staff training,2025-06-05,2025-07-30,,Overdue
+ACT0305,INC0028,Provide staff training,2025-04-13,2025-07-10,2025-07-21,Completed
+ACT0306,INC0883,Provide staff training,2025-03-06,2025-03-25,,Overdue
+ACT0307,INC0246,Review internal procedures,2025-12-26,2026-01-25,,In Progress
+ACT0308,INC0713,Review contingency plan,2025-11-18,2026-02-04,,In Progress
+ACT0309,INC0928,Improve system monitoring,2025-02-15,2025-04-12,2025-03-25,Completed
+ACT0310,INC0039,Provide staff training,2025-06-09,2025-06-26,,Overdue
+ACT0311,INC0449,Improve system monitoring,2025-09-27,2025-12-04,2025-10-25,Completed
+ACT0312,INC0627,Provide staff training,2025-07-30,2025-08-24,,Overdue
+ACT0313,INC0929,Review internal procedures,2025-03-08,2025-05-21,2025-06-29,Completed
+ACT0314,INC0757,Review internal procedures,2025-05-08,2025-07-22,2025-06-14,Completed
+ACT0315,INC0699,Review contingency plan,2025-05-12,2025-07-28,2025-08-22,Completed
+ACT0316,INC0993,Provide staff training,2025-04-15,2025-06-04,2025-06-08,Completed
+ACT0317,INC0700,Improve system monitoring,2025-12-17,2026-01-21,,In Progress
+ACT0318,INC0115,Review contingency plan,2025-03-12,2025-06-01,2025-03-28,Completed
+ACT0319,INC0522,Provide staff training,2025-09-17,2025-11-13,2025-11-24,Completed
+ACT0320,INC0507,Improve system monitoring,2025-11-30,2026-02-01,,In Progress
+ACT0321,INC0012,Improve system monitoring,2025-10-19,2025-11-13,2025-12-22,Completed
+ACT0322,INC0749,Provide staff training,2025-10-21,2025-12-22,2025-10-31,Completed
+ACT0323,INC0481,Provide staff training,2025-02-25,2025-04-25,,Overdue
+ACT0324,INC0805,Improve system monitoring,2025-02-16,2025-03-25,2025-02-21,Completed
+ACT0325,INC0212,Review security controls,2025-10-13,2025-12-25,2025-11-22,Completed
+ACT0326,INC0234,Improve system monitoring,2025-10-01,2025-10-26,,Overdue
+ACT0327,INC0845,Review internal procedures,2025-09-29,2025-12-07,2025-10-21,Completed
+ACT0328,INC0252,Review internal procedures,2025-05-31,2025-08-27,2025-08-23,Completed
+ACT0329,INC0165,Review internal procedures,2025-07-08,2025-09-04,2025-07-13,Completed
+ACT0330,INC0070,Provide staff training,2025-01-04,2025-01-26,2025-03-15,Completed
+ACT0331,INC0561,Review contingency plan,2025-04-17,2025-06-13,,Overdue
+ACT0332,INC0015,Provide staff training,2025-07-09,2025-09-02,,Overdue
+ACT0333,INC0050,Review internal procedures,2025-02-13,2025-04-10,,Overdue
+ACT0334,INC0238,Provide staff training,2025-02-15,2025-03-22,,Overdue
+ACT0335,INC0019,Review internal procedures,2025-01-16,2025-03-19,2025-02-22,Completed
+ACT0336,INC0740,Review security controls,2025-03-16,2025-04-20,2025-07-02,Completed
+ACT0337,INC0626,Improve system monitoring,2025-12-29,2026-02-24,,In Progress
+ACT0338,INC0595,Review security controls,2025-09-14,2025-11-13,2025-12-03,Completed
+ACT0339,INC0269,Provide staff training,2025-12-14,2026-02-16,,In Progress
+ACT0340,INC0307,Improve system monitoring,2025-04-03,2025-06-17,2025-06-16,Completed
+ACT0341,INC0156,Review internal procedures,2025-08-03,2025-10-24,,Overdue
+ACT0342,INC0912,Review internal procedures,2025-11-21,2026-02-03,,In Progress
+ACT0343,INC0647,Review internal procedures,2025-05-06,2025-07-20,2025-08-31,Completed
+ACT0344,INC0255,Review internal procedures,2025-08-26,2025-11-15,2025-10-10,Completed
+ACT0345,INC0472,Review internal procedures,2025-09-12,2025-10-15,2025-09-18,Completed
+ACT0346,INC0126,Improve system monitoring,2025-11-04,2025-12-11,,Overdue
+ACT0347,INC0649,Strengthen fraud detection,2025-12-23,2026-02-16,,In Progress
+ACT0348,INC0525,Improve system monitoring,2025-08-09,2025-09-28,,Overdue
+ACT0349,INC0544,Review internal procedures,2025-07-27,2025-10-03,2025-09-15,Completed
+ACT0350,INC0214,Provide staff training,2025-11-13,2025-11-28,,Overdue
+ACT0351,INC0780,Provide staff training,2025-09-07,2025-10-02,2025-11-16,Completed
+ACT0352,INC0312,Strengthen fraud detection,2025-05-08,2025-07-18,2025-06-27,Completed
+ACT0353,INC0661,Review internal procedures,2025-08-15,2025-10-31,2025-11-19,Completed
+ACT0354,INC0669,Review internal procedures,2025-07-14,2025-08-20,2025-09-06,Completed
+ACT0355,INC0545,Provide staff training,2025-03-26,2025-05-03,2025-06-29,Completed
+ACT0356,INC0051,Improve system monitoring,2025-07-05,2025-08-31,2025-08-28,Completed
+ACT0357,INC0554,Provide staff training,2025-08-14,2025-10-04,2025-09-14,Completed
+ACT0358,INC0206,Review internal procedures,2025-11-26,2025-12-23,,Overdue
+ACT0359,INC0029,Improve system monitoring,2025-07-26,2025-09-17,2025-09-30,Completed
+ACT0360,INC0947,Review internal procedures,2025-02-27,2025-05-15,,Overdue
+ACT0361,INC0747,Improve system monitoring,2025-12-27,2026-03-07,,In Progress
+ACT0362,INC0434,Review internal procedures,2025-07-25,2025-10-10,2025-09-09,Completed
+ACT0363,INC0410,Improve system monitoring,2025-04-14,2025-06-16,2025-08-09,Completed
+ACT0364,INC0073,Provide staff training,2025-10-04,2025-12-24,2025-11-21,Completed
+ACT0365,INC0718,Improve system monitoring,2025-05-19,2025-06-21,2025-09-16,Completed
+ACT0366,INC0138,Provide staff training,2025-05-14,2025-06-01,2025-07-07,Completed
+ACT0367,INC0163,Review security controls,2025-11-06,2025-11-29,2025-11-13,Completed
+ACT0368,INC0325,Provide staff training,2025-11-13,2026-02-11,,In Progress
+ACT0369,INC0165,Review internal procedures,2025-07-08,2025-09-09,2025-11-02,Completed
+ACT0370,INC0271,Review contingency plan,2025-05-15,2025-06-17,2025-07-20,Completed
+ACT0371,INC0280,Improve system monitoring,2025-11-12,2026-01-30,,In Progress
+ACT0372,INC0596,Improve system monitoring,2025-03-02,2025-04-09,2025-06-09,Completed
+ACT0373,INC0378,Strengthen fraud detection,2025-10-02,2025-12-01,2025-12-17,Completed
+ACT0374,INC0728,Strengthen fraud detection,2025-07-28,2025-08-30,,Overdue
+ACT0375,INC0042,Improve system monitoring,2025-11-09,2025-12-01,,Overdue
+ACT0376,INC0719,Improve system monitoring,2025-05-31,2025-07-05,2025-06-28,Completed
+ACT0377,INC0126,Improve system monitoring,2025-11-04,2025-12-06,2025-11-19,Completed
+ACT0378,INC0070,Provide staff training,2025-01-04,2025-03-02,2025-04-03,Completed
+ACT0379,INC0301,Review internal procedures,2025-10-05,2025-10-21,,Overdue
+ACT0380,INC0411,Review security controls,2025-01-23,2025-02-25,2025-04-21,Completed
+ACT0381,INC0196,Review internal procedures,2025-08-20,2025-10-17,2025-09-09,Completed
+ACT0382,INC0534,Improve system monitoring,2025-03-10,2025-04-23,2025-04-14,Completed
+ACT0383,INC0369,Review internal procedures,2025-12-18,2026-02-19,,In Progress
+ACT0384,INC0339,Strengthen fraud detection,2025-10-10,2025-12-13,2025-12-26,Completed
+ACT0385,INC0359,Improve system monitoring,2025-02-07,2025-05-06,2025-05-13,Completed
+ACT0386,INC0389,Strengthen fraud detection,2025-11-22,2026-02-08,,In Progress
+ACT0387,INC0515,Strengthen fraud detection,2025-04-01,2025-05-03,2025-04-11,Completed
+ACT0388,INC0501,Improve system monitoring,2025-07-13,2025-09-18,,Overdue
+ACT0389,INC0096,Provide staff training,2025-01-30,2025-04-02,2025-03-01,Completed
+ACT0390,INC0450,Review internal procedures,2025-02-07,2025-04-08,2025-02-27,Completed
+ACT0391,INC0124,Review internal procedures,2025-03-30,2025-06-13,2025-07-14,Completed
+ACT0392,INC0311,Provide staff training,2025-07-11,2025-08-06,,Overdue
+ACT0393,INC0164,Review internal procedures,2025-07-13,2025-08-25,2025-09-18,Completed
+ACT0394,INC0347,Provide staff training,2025-11-09,2026-01-25,,In Progress
+ACT0395,INC0854,Review security controls,2025-02-28,2025-05-21,,Overdue
+ACT0396,INC0065,Provide staff training,2025-10-02,2025-10-19,2025-10-12,Completed
+ACT0397,INC0550,Review internal procedures,2025-01-02,2025-02-21,2025-01-19,Completed
+ACT0398,INC0561,Review contingency plan,2025-04-17,2025-05-22,2025-06-09,Completed
+ACT0399,INC0941,Review internal procedures,2025-03-02,2025-03-29,2025-04-30,Completed
+ACT0400,INC0343,Provide staff training,2025-02-13,2025-03-04,2025-05-20,Completed
+ACT0401,INC0728,Strengthen fraud detection,2025-07-28,2025-09-21,2025-10-11,Completed
+ACT0402,INC0732,Review internal procedures,2025-11-26,2026-01-30,,In Progress
+ACT0403,INC0597,Review internal procedures,2025-08-29,2025-10-23,2025-12-25,Completed
+ACT0404,INC0042,Improve system monitoring,2025-11-09,2025-12-21,,Overdue
+ACT0405,INC0161,Review internal procedures,2025-08-01,2025-10-13,,Overdue
+ACT0406,INC0781,Review internal procedures,2025-01-18,2025-03-23,2025-05-17,Completed
+ACT0407,INC0142,Review security controls,2025-05-04,2025-07-27,2025-05-14,Completed
+ACT0408,INC0016,Review internal procedures,2025-11-02,2025-12-13,,Overdue
+ACT0409,INC0871,Provide staff training,2025-01-16,2025-02-18,2025-03-10,Completed
+ACT0410,INC0690,Provide staff training,2025-02-04,2025-03-25,2025-04-07,Completed
+ACT0411,INC0093,Review internal procedures,2025-11-04,2025-12-27,,Overdue
+ACT0412,INC0021,Strengthen fraud detection,2025-01-21,2025-03-11,,Overdue
+ACT0413,INC0223,Strengthen fraud detection,2025-12-17,2026-03-05,,In Progress
+ACT0414,INC0301,Review internal procedures,2025-10-05,2025-10-23,2025-10-31,Completed
+ACT0415,INC0981,Strengthen fraud detection,2025-08-29,2025-10-23,,Overdue
+ACT0416,INC0195,Strengthen fraud detection,2025-07-11,2025-08-27,2025-08-02,Completed
+ACT0417,INC0256,Strengthen fraud detection,2025-01-31,2025-03-03,,Overdue
+ACT0418,INC0495,Provide staff training,2025-05-30,2025-08-01,2025-08-21,Completed
+ACT0419,INC0535,Review internal procedures,2025-10-26,2026-01-09,2025-12-14,Completed
+ACT0420,INC0206,Review internal procedures,2025-11-26,2026-01-21,,In Progress
+ACT0421,INC0418,Provide staff training,2025-06-10,2025-07-01,2025-06-24,Completed
+ACT0422,INC0163,Review security controls,2025-11-06,2025-11-26,2025-12-14,Completed
+ACT0423,INC0242,Provide staff training,2025-10-11,2025-11-27,,Overdue
+ACT0424,INC0653,Review internal procedures,2025-01-19,2025-03-25,2025-01-27,Completed
+ACT0425,INC0758,Review contingency plan,2025-08-11,2025-09-18,2025-09-01,Completed
+ACT0426,INC0181,Review security controls,2025-08-10,2025-09-17,2025-11-21,Completed
+ACT0427,INC0164,Review internal procedures,2025-07-13,2025-10-01,2025-09-16,Completed
+ACT0428,INC0278,Review internal procedures,2025-10-10,2025-10-26,2025-10-18,Completed
+ACT0429,INC0692,Strengthen fraud detection,2025-11-21,2025-12-12,,Overdue
+ACT0430,INC0341,Review internal procedures,2025-07-14,2025-08-09,2025-10-13,Completed
+ACT0431,INC0177,Provide staff training,2025-04-26,2025-07-24,,Overdue
+ACT0432,INC0570,Provide staff training,2025-12-26,2026-02-16,,In Progress
+ACT0433,INC0369,Review internal procedures,2025-12-18,2026-01-14,,In Progress
+ACT0434,INC0510,Improve system monitoring,2025-09-07,2025-10-15,2025-11-20,Completed
+ACT0435,INC0467,Provide staff training,2025-08-20,2025-11-16,,Overdue
+ACT0436,INC0359,Improve system monitoring,2025-02-07,2025-04-15,2025-03-12,Completed
+ACT0437,INC0478,Review contingency plan,2025-05-24,2025-06-25,,Overdue
+ACT0438,INC0651,Review internal procedures,2025-03-11,2025-04-13,2025-04-03,Completed
+ACT0439,INC0241,Strengthen fraud detection,2025-07-05,2025-07-25,2025-09-25,Completed
+ACT0440,INC0969,Provide staff training,2025-11-03,2026-01-15,,In Progress
+ACT0441,INC0503,Provide staff training,2025-03-25,2025-04-19,,Overdue
+ACT0442,INC0056,Improve system monitoring,2025-12-30,2026-02-04,,In Progress
+ACT0443,INC0605,Review internal procedures,2025-02-15,2025-03-28,2025-04-04,Completed
+ACT0444,INC0842,Improve system monitoring,2025-02-05,2025-04-08,2025-03-04,Completed
+ACT0445,INC0746,Improve system monitoring,2025-12-24,2026-02-23,,In Progress
+ACT0446,INC0880,Improve system monitoring,2025-02-06,2025-04-22,,Overdue
+ACT0447,INC0861,Improve system monitoring,2025-09-28,2025-11-04,,Overdue
+ACT0448,INC0775,Improve system monitoring,2025-10-08,2025-11-21,2025-12-03,Completed
+ACT0449,INC0249,Strengthen fraud detection,2025-04-29,2025-06-12,2025-08-18,Completed
+ACT0450,INC0267,Review internal procedures,2025-01-21,2025-02-08,2025-02-20,Completed
+ACT0451,INC0155,Provide staff training,2025-04-22,2025-07-02,2025-05-28,Completed
+ACT0452,INC0889,Strengthen fraud detection,2025-01-23,2025-03-19,2025-04-03,Completed
+ACT0453,INC0427,Review internal procedures,2025-09-03,2025-10-24,2025-09-13,Completed
+ACT0454,INC0752,Review internal procedures,2025-11-20,2026-02-18,2025-12-11,Completed
+ACT0455,INC0346,Improve system monitoring,2025-12-31,2026-01-28,,In Progress
+ACT0456,INC0199,Review internal procedures,2025-10-21,2026-01-17,,In Progress
+ACT0457,INC0469,Improve system monitoring,2025-10-11,2025-12-16,2025-12-30,Completed
+ACT0458,INC0371,Review internal procedures,2025-11-18,2025-12-19,2025-12-06,Completed
+ACT0459,INC0339,Strengthen fraud detection,2025-10-10,2025-12-15,,Overdue
+ACT0460,INC0717,Provide staff training,2025-08-24,2025-11-04,2025-10-24,Completed
+ACT0461,INC0056,Improve system monitoring,2025-12-30,2026-02-10,,In Progress
+ACT0462,INC0527,Provide staff training,2025-04-27,2025-06-07,2025-06-07,Completed
+ACT0463,INC0688,Provide staff training,2025-05-29,2025-08-15,2025-06-29,Completed
+ACT0464,INC0569,Provide staff training,2025-11-28,2025-12-25,,Overdue
+ACT0465,INC0838,Provide staff training,2025-04-22,2025-05-08,,Overdue
+ACT0466,INC0907,Provide staff training,2025-04-19,2025-06-23,2025-06-13,Completed
+ACT0467,INC0575,Review internal procedures,2025-02-24,2025-05-18,2025-04-23,Completed
+ACT0468,INC0640,Improve system monitoring,2025-04-10,2025-06-02,2025-07-29,Completed
+ACT0469,INC0415,Review internal procedures,2025-08-02,2025-08-27,,Overdue
+ACT0470,INC0324,Review security controls,2025-11-20,2026-01-14,,In Progress
+ACT0471,INC0645,Review internal procedures,2025-02-18,2025-03-24,,Overdue
+ACT0472,INC0668,Review internal procedures,2025-09-05,2025-11-21,2025-12-13,Completed
+ACT0473,INC0870,Review security controls,2025-10-09,2025-12-09,,Overdue
+ACT0474,INC0632,Strengthen fraud detection,2025-11-24,2026-01-03,2025-12-25,Completed
+ACT0475,INC0667,Review security controls,2025-10-02,2025-12-03,2025-11-26,Completed
+ACT0476,INC0677,Improve system monitoring,2025-02-24,2025-04-30,2025-04-10,Completed
+ACT0477,INC0932,Improve system monitoring,2025-06-25,2025-08-30,2025-07-11,Completed
+ACT0478,INC0440,Review contingency plan,2025-12-15,2026-01-26,2025-12-28,Completed
+ACT0479,INC0287,Provide staff training,2025-11-28,2026-01-25,,In Progress
+ACT0480,INC0580,Strengthen fraud detection,2025-08-08,2025-08-26,2025-09-30,Completed
+ACT0481,INC0369,Review internal procedures,2025-12-18,2026-02-01,,In Progress
+ACT0482,INC0648,Review security controls,2025-08-31,2025-10-13,,Overdue
+ACT0483,INC0267,Review internal procedures,2025-01-21,2025-03-17,2025-02-04,Completed
+ACT0484,INC0948,Strengthen fraud detection,2025-12-01,2026-02-26,,In Progress
+ACT0485,INC0936,Review internal procedures,2025-03-01,2025-05-27,2025-05-02,Completed
+ACT0486,INC0268,Review contingency plan,2025-05-17,2025-07-07,,Overdue
+ACT0487,INC0709,Strengthen fraud detection,2025-03-30,2025-06-02,,Overdue
+ACT0488,INC0785,Review internal procedures,2025-09-23,2025-10-16,2025-12-11,Completed
+ACT0489,INC0399,Improve system monitoring,2025-01-10,2025-03-02,,Overdue
+ACT0490,INC0467,Provide staff training,2025-08-20,2025-10-26,2025-09-14,Completed
+ACT0491,INC0734,Review internal procedures,2025-11-12,2026-01-17,,In Progress
+ACT0492,INC0254,Improve system monitoring,2025-10-17,2026-01-13,,In Progress
+ACT0493,INC0476,Provide staff training,2025-04-21,2025-06-10,2025-05-15,Completed
+ACT0494,INC0471,Strengthen fraud detection,2025-11-24,2026-02-16,,In Progress
+ACT0495,INC0363,Improve system monitoring,2025-05-09,2025-08-06,2025-05-30,Completed
+ACT0496,INC0668,Review internal procedures,2025-09-05,2025-11-02,2025-09-29,Completed
+ACT0497,INC0162,Improve system monitoring,2025-07-02,2025-07-23,2025-09-03,Completed
+ACT0498,INC0351,Review security controls,2025-01-23,2025-03-07,2025-02-07,Completed
+ACT0499,INC0488,Provide staff training,2025-01-01,2025-03-15,2025-02-04,Completed
+ACT0500,INC0405,Review internal procedures,2025-03-06,2025-05-04,2025-06-27,Completed
