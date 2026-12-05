@@ -243,3 +243,67 @@ The observed dashboard results matched the expected values for the tested scenar
 - Corrective action status is evaluated against the reference date of December 31, 2025.
 - The dashboard is a proof of concept, not a production risk monitoring system.
 - The report uses imported data rather than a live operational data source.
+
+## Corrective Action Monitoring — Dashboard Extension
+
+### Functional Requirements
+
+- Display total, completed and overdue corrective actions.
+- Display the overdue action rate.
+- Provide an action-level monitoring table.
+- Calculate overdue duration for individual corrective actions.
+- Highlight overdue duration through conditional formatting.
+- Display corrective actions by department and status.
+- Provide independent department, severity and status filters.
+
+### DAX Calculated Column
+
+```dax
+Days Overdue =
+IF(
+    corrective_actions[action_status] = "Overdue",
+    DATEDIFF(
+        corrective_actions[due_date],
+        DATE(2025, 12, 31),
+        DAY
+    ),
+    BLANK()
+)
+```
+
+### Conditional Formatting
+
+| Days Overdue | Color |
+|---|---|
+| 1–30 | Yellow |
+| 31–90 | Orange |
+| Above 90 | Red |
+
+These thresholds are illustrative monitoring criteria.
+
+### Functional Validation
+
+- [x] Display 500 total corrective actions.
+- [x] Display 315 completed actions.
+- [x] Display 127 overdue actions.
+- [x] Display an overall overdue action rate of 25.40%.
+- [x] Sort corrective actions by overdue duration.
+- [x] Verify conditional formatting for actions overdue by more than 90 days.
+- [x] Verify combined department, severity and status filtering.
+
+The combined selection of Compliance, Critical and Overdue returned two corrective actions:
+
+| Action ID | Days Overdue |
+|---|---:|
+| ACT0019 | 323 |
+| ACT0392 | 147 |
+
+### Additional Limitations
+
+- Completed actions are not differentiated by deadline compliance.
+- Overdue duration is calculated against a fixed reporting reference date.
+- Status filters affect the population used to calculate dashboard indicators.
+
+### Additional Deliverable
+
+- `dashboard/corrective_action_monitoring_preview.png`
